@@ -208,6 +208,45 @@
     .foto-ro { width: 92px; }
     .foto-ro .thumb { width: 92px; height: 92px; }
     .foto-ro .cap { font-size: 11px; color: var(--texto-suave); margin-top: 2px; word-break: break-word; }
+    .dst-box { border: 1px dashed var(--borde); border-radius: 10px; padding: 10px; margin-bottom: 14px; background: #FAFAF9; }
+    .dst-box summary { font-weight: 700; font-size: 14px; cursor: pointer; }
+    .dst-box summary small { font-weight: 500; color: var(--texto-suave); }
+    .ev-tipos { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .ev-tipos button { min-height: 58px; border-radius: 12px; border: 1px solid var(--borde); background: #fff; font-size: 13px; font-weight: 700; color: var(--texto); text-align: left; padding: 8px 10px; cursor: pointer; display: flex; gap: 8px; align-items: center; }
+    .ev-tipos button span { font-size: 22px; }
+    .ev-tipos button.on { background: #EDE9FE; border-color: #A78BFA; }
+    .home-ev { margin-top: 12px; width: 100%; min-height: 52px; border-radius: 14px; border: 1px dashed #A78BFA; background: #F5F3FF; color: #5B21B6; font-size: 15px; font-weight: 800; cursor: pointer; }
+    /* Rutina del operario: grande, sin texto que escribir */
+    .op-top { display: flex; align-items: center; gap: 10px; font-size: 16px; margin: 4px 0 10px; }
+    .op-bar { flex: 1; height: 14px; background: #E5E7EB; border-radius: 999px; overflow: hidden; } .op-bar i { display: block; height: 100%; background: #22C55E; }
+    .op-timer { background: #DBEAFE; color: #1E3A8A; border-radius: 14px; padding: 12px; font-size: 18px; text-align: center; margin-bottom: 10px; }
+    .op-card { position: relative; background: #fff; border-radius: 22px; box-shadow: var(--shadow); padding: 18px 16px; min-height: calc(100vh - 250px); display: flex; flex-direction: column; align-items: stretch; text-align: center; }
+    .op-lugar { font-size: 18px; font-weight: 800; color: #92400E; }
+    .op-ic { font-size: 96px; line-height: 1.1; margin: 6px 0; }
+    .op-nm { font-size: 26px; font-weight: 900; line-height: 1.15; margin-bottom: 8px; }
+    .op-sub { font-size: 18px; color: var(--texto-suave); margin: 6px 0 12px; }
+    .op-voz { position: absolute; top: 12px; right: 12px; width: 60px; height: 60px; border-radius: 50%; border: none; background: #FEF3C7; font-size: 30px; cursor: pointer; }
+    .op-btn { border: none; border-radius: 18px; font-size: 20px; font-weight: 900; padding: 18px 10px; min-height: 76px; cursor: pointer; margin-top: 10px; }
+    .op-btn.grande { min-height: 110px; font-size: 30px; margin-top: auto; }
+    .op-btn.verde { background: #16A34A; color: #fff; } .op-btn.gris { background: #F1F5F9; color: var(--texto); } .op-btn.azul { background: #2563EB; color: #fff; } .op-btn.rojo { background: #DC2626; color: #fff; }
+    .op-grid, .op-grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .op-reloj { font-size: 44px; font-weight: 900; font-variant-numeric: tabular-nums; color: #1D4ED8; margin: 4px 0 8px; }
+    .op-lbl { font-size: 18px; font-weight: 800; margin-top: 6px; }
+    .op-step { display: flex; align-items: center; justify-content: center; gap: 14px; margin: 6px 0; }
+    .op-step button { width: 84px; height: 84px; border-radius: 22px; border: none; background: #E0E7FF; font-size: 46px; font-weight: 900; cursor: pointer; }
+    .op-step .v { min-width: 110px; font-size: 48px; font-weight: 900; font-variant-numeric: tabular-nums; }
+    .op-alerta { background: #FEE2E2; color: #991B1B; border-radius: 12px; padding: 10px; font-size: 16px; font-weight: 700; margin-top: 8px; }
+    .op-pie { display: flex; gap: 10px; margin-top: 12px; }
+    .op-mini { flex: 1; min-height: 58px; border-radius: 14px; border: 1px solid var(--borde); background: #fff; font-size: 16px; font-weight: 800; cursor: pointer; margin-top: 8px; }
+    .op-mini.rec { background: #DC2626; color: #fff; }
+    .op-card.cc .op-ic { font-size: 54px; margin: 0; } .op-card.cc .op-nm { font-size: 20px; margin-bottom: 2px; } .op-card.cc .op-reloj { font-size: 28px; margin: 0 0 2px; }
+    .op-card.cc .op-btn.grande { min-height: 80px; font-size: 26px; } .op-card.cc .op-step button { width: 74px; height: 74px; } .op-card.cc .op-btn { min-height: 64px; margin-top: 6px; } .op-card.cc .op-pie { margin-top: 6px; } .op-card.cc .op-mini { min-height: 50px; margin-top: 4px; }
+    .op-prod { display: block; margin: 14px auto 0; border: none; background: transparent; color: var(--texto-suave); font-size: 13px; cursor: pointer; }
+    #volverRutina { display: none; }
+    body[data-pmodo="rutina"] #volverRutina, body[data-pmodo="rutinarev"] #volverRutina { display: block; }
+    body[data-pmodo="rutina"] .sub-tab-btn[data-sub="sub-entregas"], body[data-pmodo="rutina"] .sub-tab-btn[data-sub="sub-aves"], body[data-pmodo="rutina"] #btnHistorico,
+    body[data-pmodo="rutinarev"] .sub-tab-btn[data-sub="sub-entregas"], body[data-pmodo="rutinarev"] .sub-tab-btn[data-sub="sub-aves"] { display: none; }
+    body[data-pmodo="aves"] #view-produccion .recoleccion-header, body[data-pmodo="entregas"] #view-produccion .recoleccion-header { display: none; }
     /* Inicio con cuadros */
     nav { display: none !important; }
     .hdr-back { display: none; border: none; background: #E9ECEF; color: var(--texto); font-size: 15px; font-weight: 700; padding: 9px 12px; border-radius: 10px; cursor: pointer; flex-shrink: 0; }
@@ -278,6 +317,7 @@
   <nav>
     <button class="tab-btn" data-view="view-produccion">1. Recolección</button>
     <button class="tab-btn" data-view="view-rutina">✅ Rutina</button>
+    <button class="tab-btn" data-view="view-operario">🧑‍🌾 Rutina del operario</button>
     <button class="tab-btn" data-view="view-agua">💧 Agua</button>
     <button class="tab-btn" data-view="view-pastoreo">2. Pastoreo</button>
     <button class="tab-btn" data-view="view-suplementacion">💉 Plan sanitario</button>
@@ -293,13 +333,14 @@
     <div id="view-produccion" class="view">
       <div class="recoleccion-header">
         <div class="sub-tabs" style="margin-bottom:0; border:none; padding:0;">
-          <button class="sub-tab-btn active" onclick="switchSubTab('sub-recoleccion', this)">Recolección</button>
-          <button class="sub-tab-btn" onclick="switchSubTab('sub-armado', this)">Armar Cubetas</button>
-          <button class="sub-tab-btn" onclick="switchSubTab('sub-entregas', this)">📦 Entregas</button>
-          <button class="sub-tab-btn" onclick="switchSubTab('sub-aves', this)">🐔 Aves</button>
+          <button class="sub-tab-btn active" data-sub="sub-recoleccion" onclick="switchSubTab('sub-recoleccion', this)">Recolección</button>
+          <button class="sub-tab-btn" data-sub="sub-armado" onclick="switchSubTab('sub-armado', this)">Armar Cubetas</button>
+          <button class="sub-tab-btn" data-sub="sub-entregas" onclick="switchSubTab('sub-entregas', this)">📦 Entregas</button>
+          <button class="sub-tab-btn" data-sub="sub-aves" onclick="switchSubTab('sub-aves', this)">🐔 Aves</button>
         </div>
         <button class="btn btn-sec btn-sm" id="btnHistorico">📋</button>
       </div>
+      <button type="button" class="pa-back" id="volverRutina">← Volver a la rutina (la tarea sigue con su cronómetro)</button>
 
       <!-- VISTA INTERNA 1: RECOLECCIÓN -->
       <div id="sub-recoleccion" class="sub-view">
@@ -340,9 +381,12 @@
           </div>
 
           <div class="form-group">
-            <label>Descarte / Rotos</label>
+            <label>Descarte real (rotos, sucios, defectos)</label>
             <input type="number" id="inpDescarte" min="0" placeholder="0">
           </div>
+          <details class="dst-box" id="dst_box"><summary>➕ Otros destinos <small>(no son descarte: señuelo, consumo, regalo, muestra, pérdida)</small></summary>
+            <div class="grid-2" style="margin-top:8px;"><div class="form-group"><label>🪺 Señuelo</label><input type="number" inputmode="numeric" min="0" id="dst_senuelo" placeholder="0"></div><div class="form-group"><label>🍳 Consumo</label><input type="number" inputmode="numeric" min="0" id="dst_consumo" placeholder="0"></div><div class="form-group"><label>🎁 Regalo</label><input type="number" inputmode="numeric" min="0" id="dst_regalo" placeholder="0"></div><div class="form-group"><label>🔬 Muestra</label><input type="number" inputmode="numeric" min="0" id="dst_muestra" placeholder="0"></div><div class="form-group"><label>💨 Pérdida</label><input type="number" inputmode="numeric" min="0" id="dst_perdida" placeholder="0"></div></div>
+            <div style="font-size:11px; color:var(--texto-suave);">Cuentan como huevos puestos (postura), pero no entran al descarte ni al armado.</div></details>
 
           <div class="form-group">
             <label>Observaciones (Opcional)</label>
@@ -413,6 +457,8 @@
 
     <!-- PESTAÑA TABLERO -->
     <div id="view-rutina" class="view"><div id="rutinaRoot"></div></div>
+    <!-- RUTINA DEL OPERARIO (RF-07) -->
+    <div id="view-operario" class="view"><div id="operarioRoot"></div></div>
 
     <!-- PESTAÑA AGUA: FOR-SAN-01 -->
     <div id="view-agua" class="view"><div id="aguaRoot"></div></div>
@@ -431,6 +477,17 @@
         <button class="btn btn-sec" data-act="admin-galpones">🏠 Crear o editar galpones y potreros</button>
       </div>
     </div>
+
+  <!-- EVENTO (RF-05) -->
+  <div class="modal" id="modalEvento">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 style="font-size:16px;">📌 Registrar evento</h2>
+        <button class="btn btn-sec btn-sm" onclick="cerrarModal('modalEvento')">✕ Cerrar</button>
+      </div>
+      <div id="eventoBody"></div>
+    </div>
+  </div>
 
   <!-- PESAJE DE AVES -->
   <div class="modal" id="modalPesaje">
@@ -595,7 +652,10 @@
         <div class="form-group"><label>Tipo AA</label><input type="number" id="editRecAA"></div>
         <div class="form-group"><label>Tipo AAA</label><input type="number" id="editRecAAA"></div>
       </div>
-      <div class="form-group"><label>Descarte / Rotos</label><input type="number" id="editRecDescarte"></div>
+      <div class="form-group"><label>Descarte real (rotos, sucios, defectos)</label><input type="number" id="editRecDescarte"></div>
+      <details class="dst-box" id="edst_box"><summary>➕ Otros destinos <small>(no son descarte: señuelo, consumo, regalo, muestra, pérdida)</small></summary>
+            <div class="grid-2" style="margin-top:8px;"><div class="form-group"><label>🪺 Señuelo</label><input type="number" inputmode="numeric" min="0" id="edst_senuelo" placeholder="0"></div><div class="form-group"><label>🍳 Consumo</label><input type="number" inputmode="numeric" min="0" id="edst_consumo" placeholder="0"></div><div class="form-group"><label>🎁 Regalo</label><input type="number" inputmode="numeric" min="0" id="edst_regalo" placeholder="0"></div><div class="form-group"><label>🔬 Muestra</label><input type="number" inputmode="numeric" min="0" id="edst_muestra" placeholder="0"></div><div class="form-group"><label>💨 Pérdida</label><input type="number" inputmode="numeric" min="0" id="edst_perdida" placeholder="0"></div></div>
+            <div style="font-size:11px; color:var(--texto-suave);">Cuentan como huevos puestos (postura), pero no entran al descarte ni al armado.</div></details>
       <div class="form-group"><label>Observaciones</label><textarea id="editRecObs" rows="2"></textarea></div>
       <div class="form-group" id="editRecLoteGrp"><label>Lote</label><select id="editRecLote"></select></div>
 
@@ -954,6 +1014,7 @@
       inpFecha.value = todayISO(); inpHora.value = "16:00";
       inpB.value = ""; inpA.value = ""; inpAA.value = ""; inpAAA.value = "";
       inpDescarte.value = ""; inpObs.value = "";
+      ponerDestinos("dst_", null);
       if($("inpLote")) $("inpLote").value = "";
       actualizarInfoPostura();
     }
@@ -968,8 +1029,9 @@
       const aaa = parseInt(inpAAA.value, 10) || 0;
       const descarte = parseInt(inpDescarte.value, 10) || 0;
       const obs = inpObs.value.trim();
+      const destinos = leerDestinos("dst_");
 
-      if(b===0 && a===0 && aa===0 && aaa===0 && descarte===0){
+      if(b===0 && a===0 && aa===0 && aaa===0 && descarte===0 && !destinos){
         showToast("Ingresa al menos un dato de producción", "err"); return;
       }
 
@@ -982,7 +1044,8 @@
       } else if(layReg.length === 1){ loteSel = layReg[0].id; }
       registros.push({
         loteId: loteSel,
-        id: uid(), fecha, hora, B: b, A: a, AA: aa, AAA: aaa, descarte, observaciones: obs, empacado: false, creado: new Date().toISOString()
+        id: uid(), fecha, hora, B: b, A: a, AA: aa, AAA: aaa, descarte, observaciones: obs, empacado: false, creado: new Date().toISOString(),
+        ...(destinos ? { destinos } : {})
       });
       setRegistros(registros);
       limpiarFormularioRecoleccion();
@@ -1009,7 +1072,8 @@
         if(r.observaciones) observacionesDia.push(r.observaciones);
       });
       totalAptos = totalB + totalA + totalAA + totalAAA;
-      const totalGeneral = totalAptos + totalDescarte;
+      const dstDia = sumarDestinos(registros), nDst = Object.values(dstDia).reduce((a, b) => a + b, 0);
+      const totalGeneral = totalAptos + totalDescarte + nDst;
       const pctDescarte = totalGeneral > 0 ? ((totalDescarte / totalGeneral) * 100).toFixed(1) : "0.0";
 
       cont.innerHTML = `
@@ -1018,7 +1082,8 @@
           <div class="kv"><span>Registros en este día</span><b>${registros.length} turno(s)</b></div>
           ${posturaKV(fechaSeleccionada)}
           <div class="kv"><span>Total Huevos Aptos Comerciales</span><b>${totalAptos} huevos</b></div>
-          <div class="kv"><span>Descarte / Rotos</span><b style="color:var(--alerta)">${totalDescarte} huevos (${pctDescarte}%)</b></div>
+          <div class="kv"><span>Descarte real</span><b style="color:var(--alerta)">${totalDescarte} huevos (${pctDescarte}%)</b></div>
+          ${nDst ? `<div class="kv"><span>Otros destinos (no descarte)</span><b>${nDst} · ${destinosTxt(dstDia)}</b></div>` : ""}
           <div class="kv"><span>Distribución Tipo AAA</span><b>${totalAAA} (${totalAptos > 0 ? ((totalAAA/totalAptos)*100).toFixed(1) : 0}%)</b></div>
           <div class="kv"><span>Distribución Tipo AA</span><b>${totalAA} (${totalAptos > 0 ? ((totalAA/totalAptos)*100).toFixed(1) : 0}%)</b></div>
           <div class="kv"><span>Distribución Tipo A</span><b>${totalA} (${totalAptos > 0 ? ((totalA/totalAptos)*100).toFixed(1) : 0}%)</b></div>
@@ -1092,8 +1157,13 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
         cont.innerHTML = '<div class="empty-msg">No hay días con registros pendientes de empaque.</div>';
         return;
       }
+      // Días que ya se empacaron y entregaron, pero cuyo armado nunca se confirmó
+      const ultEnt = (getEnt().map(e => e.fechaArmado).filter(Boolean).sort().pop()) || null;
+      const viejos = ultEnt ? fechas.filter(f => f < ultEnt) : [];
+      const aviso = viejos.length ? `<div class="banner" style="background:#FEF3C7; color:#92400E; margin-bottom:10px;">⚠️ Hay <b>${viejos.length} día(s)</b> anteriores a tu último paquete (${fmtFechaLegible(ultEnt)}) que siguen como pendientes: se armaron sin tocar <b>«Confirmar empaque»</b>.
+        <button type="button" class="btn btn-sec btn-sm" id="btnCerrarViejos" style="margin-top:8px;">✔ Marcar como ya armados hasta…</button></div>` : "";
 
-      cont.innerHTML = fechas.map(f=>{
+      cont.innerHTML = aviso + fechas.map(f=>{
         const t = porFecha[f];
         return `
           <label class="day-check">
@@ -1105,6 +1175,22 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
           </label>`;
       }).join("");
     }
+
+    document.addEventListener("click", function(e){
+      if(!(e.target && e.target.id === "btnCerrarViejos")) return;
+      const ultEnt = (getEnt().map(x => x.fechaArmado).filter(Boolean).sort().pop()) || todayISO();
+      openFormModal({ title: "✔ Días ya armados", saveLabel: "Marcar",
+        fields: [{ key: "hasta", label: "Marcar como ya armados los días pendientes hasta (incluido)", type: "date" }],
+        values: { hasta: addDias(ultEnt, -1) },
+        onSave: function(out){
+          if(!out.hasta){ showToast("Escoge la fecha", "err"); return false; }
+          const regs = getRegistros(); let n = 0;
+          regs.forEach(r => { if(!r.empacado && r.fecha <= out.hasta){ r.empacado = true; r.empacadoSinArmado = true; n++; } });
+          setRegistros(regs); renderListaDias();
+          const a = getEventos(); a.push({ id: uid(), fecha: todayISO(), tipo: "metodo", loteId: "", nota: `Se cerraron ${n} registros de recolección hasta ${fmtFechaLegible(out.hasta)} que se armaron sin confirmar en la app (los armados de ese periodo no quedaron guardados)`, creado: new Date().toISOString() }); setEventos(a);
+          showToast(`✅ ${n} registro(s) marcados como ya armados`, "ok");
+        } });
+    });
 
     function calcularArmado(consolidado){
       const total = consolidado.B + consolidado.A + consolidado.AA + consolidado.AAA;
@@ -1168,7 +1254,9 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
         return;
       }
 
-      let htmlGuia = `<div class="banner">🚨 GUÍA DE ARMADO DE CUBETAS</div>`;
+      let htmlGuia = `<button class="btn btn-primary btn-conf-emp" style="margin-bottom:10px; min-height:54px; font-size:16px;">✅ Confirmar empaque (${resultado.numCubetas} cubetas) y marcar días</button>
+        <div style="font-size:12px; color:var(--texto-suave); margin:-4px 0 10px;">Tócalo cuando termines de armar: si no, el armado no queda guardado.</div>
+        <div class="banner">🚨 GUÍA DE ARMADO DE CUBETAS</div>`;
       resultado.cubetas.forEach((c, idx)=>{
         htmlGuia += `
           <div class="result-card">
@@ -1205,11 +1293,11 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
           <div class="kv"><span>Total sobrantes sueltos</span><b>${resultado.totalSobrantes}</b></div>
           <div class="kv"><span>Validación de integridad</span><b style="color:${resultado.integridadOK ? 'var(--ok)' : 'var(--alerta)'}">${resultado.integridadOK ? '✅ Correcta' : '⚠️ Revisar'}</b></div>
         </div>
-        <button class="btn btn-primary" id="btnConfirmarEmpaque" style="margin-top:4px;">✅ Confirmar empaque y marcar días</button>`;
+        <button class="btn btn-primary btn-conf-emp" id="btnConfirmarEmpaque" style="margin-top:4px;">✅ Confirmar empaque y marcar días</button>`;
 
       cont.innerHTML = htmlGuia + htmlDatos;
 
-      document.getElementById("btnConfirmarEmpaque").addEventListener("click", ()=>{
+      cont.querySelectorAll(".btn-conf-emp").forEach(btnCE => btnCE.addEventListener("click", ()=>{
         const registros = getRegistros();
         registros.forEach(r=>{ if(fechasSeleccionadas.includes(r.fecha)) r.empacado = true; });
         setRegistros(registros);
@@ -1223,7 +1311,7 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
         renderListaDias();
         document.getElementById("remB").value = ""; document.getElementById("remA").value = "";
         document.getElementById("remAA").value = ""; document.getElementById("remAAA").value = "";
-      });
+      }));
     }
 
     document.getElementById("btnCalcular")?.addEventListener("click", ()=>{
@@ -1543,7 +1631,7 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
     // ---------- Datos y utilidades de galpones / potreros ----------
     const FRUT_ESTADOS = ["Sano", "En observación", "Enfermo", "En tratamiento", "Produciendo fruto", "Recuperado"];
     const NOV_TIPOS = ["Enfermedad detectada", "Tratamiento realizado", "Dio frutos", "Poda / mantenimiento", "Otro"];
-    const MALLA_ESTADOS = ["Sin novedad", "Rotura detectada", "Requiere arreglo", "Arreglo realizado", "Mantenimiento realizado"];
+    const MALLA_ESTADOS = ["Sin novedad", "Rotura detectada", "Requiere arreglo", "Arreglo temporal", "Arreglo realizado", "Mantenimiento realizado"];
 
     function galponDe(id){ return getGalpones().find(g => g.id === id); }
     function potreroDe(g, pid){ return g ? g.potreros.find(p => p.id === pid) : null; }
@@ -2628,7 +2716,7 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
             <td class="col-chk"><input type="checkbox" class="chk-recoleccion" value="${r.id}" onchange="actualizarBotonBorradoRecoleccion()"></td>
             <td>${fmtFechaLegible(r.fecha)} ${r.hora||''}${r.loteId && nombreLote(r.loteId) ? `<br><small>🐔 ${esc(nombreLote(r.loteId))}</small>` : ''}</td>
             <td>${r.B}</td><td>${r.A}</td><td>${r.AA}</td><td>${r.AAA}</td>
-            <td>${r.descarte}</td>
+            <td>${r.descarte}${destinosReg(r) ? `<br><small style="color:#1D4ED8;">+${destinosReg(r)} otros</small>` : ""}</td>
             <td><button class="btn btn-sec btn-sm" onclick="abrirEditarRecoleccion('${r.id}')">✏️ Edit</button></td>
           </tr>`;
         });
@@ -2670,6 +2758,7 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
       document.getElementById("editRecAA").value = reg.AA;
       document.getElementById("editRecAAA").value = reg.AAA;
       document.getElementById("editRecDescarte").value = reg.descarte;
+      ponerDestinos("edst_", reg.destinos);
       document.getElementById("editRecObs").value = reg.observaciones || "";
       (function(){
         const L = getLotes(), s = document.getElementById("editRecLote");
@@ -2694,12 +2783,15 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
       registros[idx].AA = parseInt(document.getElementById("editRecAA").value,10)||0;
       registros[idx].AAA = parseInt(document.getElementById("editRecAAA").value,10)||0;
       registros[idx].descarte = parseInt(document.getElementById("editRecDescarte").value,10)||0;
+      const dstEd = leerDestinos("edst_");
+      if(dstEd) registros[idx].destinos = dstEd; else delete registros[idx].destinos;
       registros[idx].observaciones = document.getElementById("editRecObs").value.trim();
       registros[idx].loteId = document.getElementById("editRecLote").value || "";
 
       setRegistros(registros);
       showToast("✅ Registro actualizado correctamente", "ok");
       cerrarModal("modalEditarRecoleccion");
+      if($("view-tablero") && $("view-tablero").classList.contains("active")) renderTablero();
       renderHistorico(); renderListaDias();
     });
 
@@ -2711,7 +2803,7 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
       registros.forEach(r => { totalB += r.B; totalA += r.A; totalAA += r.AA; totalAAA += r.AAA; totalDescarte += r.descarte; });
       totalAptos = totalB + totalA + totalAA + totalAAA;
 
-      const datosProdStr = `- Total Registros: ${registros.length}\n- Total Huevos Aptos: ${totalAptos} (AAA: ${totalAAA}, AA: ${totalAA}, A: ${totalA}, B: ${totalB})\n- Total Descarte/Rotos: ${totalDescarte}\n- Detalle y Observaciones:\n` + registros.map(r => `  * Fecha: ${r.fecha} ${r.hora||''}${loteTxt(r)} | Aptos: ${r.B+r.A+r.AA+r.AAA} (AAA:${r.AAA}, AA:${r.AA}, A:${r.A}, B:${r.B}) | Descarte: ${r.descarte} | Obs: ${r.observaciones||'Sin observaciones'}`).join('\n');
+      const datosProdStr = `- Total Registros: ${registros.length}\n- Total Huevos Aptos: ${totalAptos} (AAA: ${totalAAA}, AA: ${totalAA}, A: ${totalA}, B: ${totalB})\n- Total Descarte real: ${totalDescarte}\n` + lineasDescarteLotes(registros, "- ").join("\n") + `\n- Detalle y Observaciones:\n` + registros.map(r => `  * Fecha: ${r.fecha} ${r.hora||''}${loteTxt(r)} | Aptos: ${r.B+r.A+r.AA+r.AAA} (AAA:${r.AAA}, AA:${r.AA}, A:${r.A}, B:${r.B}) | Descarte: ${r.descarte}${destinosReg(r) ? " | Otros destinos (no descarte): " + destinosTxt(r.destinos) : ""} | Obs: ${r.observaciones||'Sin observaciones'}`).join('\n');
 
       const promptTexto = generarPromptConDatos(datosProdStr, "Sin datos de potreros incluidos", "Sin datos de suplementación incluidos", "Sin datos de equinos incluidos", textoIndicadoresIA());
 
@@ -2848,7 +2940,7 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
       registros.forEach(r => { totalB += r.B; totalA += r.A; totalAA += r.AA; totalAAA += r.AAA; totalDescarte += r.descarte; });
       totalAptos = totalB + totalA + totalAA + totalAAA;
 
-      let resumenDias = registros.map(r => `- Fecha: ${r.fecha} ${r.hora||''}${loteTxt(r)} | Aptos: ${r.B+r.A+r.AA+r.AAA} (AAA:${r.AAA}, AA:${r.AA}, A:${r.A}, B:${r.B}) | Descarte: ${r.descarte} | Obs: ${r.observaciones||'Sin observaciones'}`);
+      let resumenDias = registros.map(r => `- Fecha: ${r.fecha} ${r.hora||''}${loteTxt(r)} | Aptos: ${r.B+r.A+r.AA+r.AAA} (AAA:${r.AAA}, AA:${r.AA}, A:${r.A}, B:${r.B}) | Descarte: ${r.descarte}${destinosReg(r) ? " | Otros destinos (no descarte): " + destinosTxt(r.destinos) : ""} | Obs: ${r.observaciones||'Sin observaciones'}`).concat(lineasDescarteLotes(registros, "- "));
       let resumenSuplementos = suplementos.map(s => `- ${s.nombre} (${s.fechaAplicacion}): Dosis ${s.dosis || 'N/A'} | Duración: ${s.duracionDias||'N/A'} días | Obs: ${s.observaciones||'Sin obs'}`);
       let resumenYegua = yeguas.map(y => `- Lucero: ${y.tipo} el ${y.fecha} | Prod/Dosis: ${y.producto||'N/A'} | Obs: ${y.observaciones||'Sin obs'}`);
 
@@ -2861,7 +2953,15 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
       const lineasAgua = fsResumenPeriodo($("rgDesde").value, $("rgHasta").value);
       const promptGlobal = generarPromptConDatos(datosProdStr, datosPotrerosStr, datosSuplementosStr, datosYeguaStr, textoIndicadoresIA()) +
         "\n\n=== TRATAMIENTO DEL AGUA (FOR-SAN-01) ===\n" + lineasAgua.map(l => "- " + l).join("\n") +
-        "\n\n=== PESAJE DE AVES (uniformidad = % de aves dentro de ±10 % del promedio) ===\n" + (function(){ const L = lineasPesajePeriodo($("rgDesde").value, $("rgHasta").value); return L.length ? L.map(l => "- " + l).join("\n") : "- Sin pesajes en el periodo."; })();
+        "\n\n=== PESAJE DE AVES (uniformidad = % de aves dentro de ±10 % del promedio) ===\n" + (function(){ const L = lineasPesajePeriodo($("rgDesde").value, $("rgHasta").value); return L.length ? L.map(l => "- " + l).join("\n") : "- Sin pesajes en el periodo."; })() +
+        (function(){
+          const dias = diasRutinaPeriodo($("rgDesde").value, $("rgHasta").value); if(!dias.length) return "\n\n=== RUTINA DEL OPERARIO ===\n- Sin jornadas en el periodo.";
+          let txt = "\n\n=== RUTINA DEL OPERARIO · REGISTRO DIARIO PARA FIRMAR ===\nINSTRUCCIÓN PARA LA IA: con los datos de cada jornada que siguen, arma el formato oficial «Registro diario de la rutina del operario» de Avícola La Cordillera, una página por día, listo para imprimir y firmar. Encabezado: empresa (Avícola La Cordillera), granja (Finca La Cordillera), fecha, nombre del operario y cumplimiento del día (tareas hechas / tareas del día). Tabla en este orden de columnas: N.º | Tarea | Galpón | Hora de inicio | Hora de fin | Minutos | Estándar | Resultado. Debajo de la tabla: número de recolecciones del día con sus horas, y el pie de firmas «Operario: ____ Firma: ____ Fecha: ____» y «Verificado por: ____ Firma: ____ Fecha: ____». No inventes datos: deja en blanco lo que no venga y marca «Pendiente» las tareas sin cerrar. Luego, aparte, señala las tareas que pasaron de su estándar y las que no se pudieron hacer, con su motivo.";
+          dias.forEach(f => { const c = cumplimientoDia(f), FJ = filasJornada(f); txt += `\n\n-- Jornada ${f} · operario ${getOpCfg().operario} · ${c.hechas} de ${c.total} tareas --\n` + FJ.t.map(r => r.join(" | ")).join("\n") + `\nRecolecciones: ${FJ.recs.length}${FJ.recs.length ? " (" + FJ.recs.join(", ") + ")" : ""}`; });
+          return txt;
+        })() +
+        "\n\n=== REGISTRO DE EVENTOS (posibles causas de cambios en los indicadores) ===\n" + (function(){ const L = lineasEventosPeriodo($("rgDesde").value, $("rgHasta").value); return L.length ? L.map(l => "- " + l).join("\n") : "- Sin eventos en el periodo."; })() +
+        "\n\n=== POSTURA POR LOTE · LÍMITES DE CONTROL (X individuales; señal = punto fuera de límites u 8 seguidos del mismo lado) ===\n" + getLotes().filter(l => l.inicioPostura).map(controlLote).map(R => R.cl == null ? `- ${R.lote.nombre}: construyendo línea base` : `- ${R.lote.nombre}: LC ${fmtN(R.cl)} %, LCI ${fmtN(R.lcl)} %, LCS ${fmtN(R.ucl)} %${R.alerta ? " · SEÑAL DE CAÍDA: " + R.alerta : ""}${R.alertaDato ? " · DATO SOSPECHOSO: " + R.alertaDato + ". " + MSG_DATO : ""}${R.alertaCambio ? " · EL PROCESO SUBIÓ: " + R.alertaCambio + ". " + MSG_CAMBIO : ""}${!R.alerta && !R.alertaDato && !R.alertaCambio ? " · sin señal" : ""}${R.excl && R.excl.length ? " · días fuera de la base: " + R.excl.join(", ") : ""}`).join("\n");
 
       const children = [];
       children.push(
@@ -2876,6 +2976,25 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
       const lineasPes = lineasPesajePeriodo($("rgDesde").value, $("rgHasta").value);
       children.push(WP("Pesaje de aves", { bold: true, size: 26, before: 240, after: 80 }));
       (lineasPes.length ? lineasPes : ["Sin pesajes en el periodo."]).forEach(l => children.push(WP(l, { after: 60 })));
+      (function(){
+        const d1 = $("rgDesde").value, d2 = $("rgHasta").value, D = getOpDias(); let hh = 0, tt = 0, n = 0;
+        Object.keys(D).filter(f => (!d1 || f >= d1) && (!d2 || f <= d2) && Object.keys(D[f].t || {}).length).forEach(f => { const c = cumplimientoDia(f); hh += c.hechas; tt += c.total; n++; });
+        children.push(WP("Rutina del operario", { bold: true, size: 26, before: 240, after: 80 }));
+        children.push(WP(tt ? `Cumplimiento de la rutina: ${hh} de ${tt} tareas (${Math.round(hh / tt * 100)} %) en ${n} jornada(s).` : "Sin jornadas de la rutina del operario en el periodo.", { after: 60 }));
+        diasRutinaPeriodo(d1, d2).forEach(f => {
+          const c = cumplimientoDia(f), FJ = filasJornada(f);
+          children.push(WP(`Registro de la rutina · ${fmtFechaLegible(f)} · ${getOpCfg().operario} · ${c.hechas} de ${c.total} tareas`, { bold: true, before: 200, after: 60 }));
+          children.push(DocxLite.table(FJ.t));
+          children.push(WP(`Recolecciones: ${FJ.recs.length}${FJ.recs.length ? " (" + FJ.recs.join(", ") + ")" : ""}`, { after: 40 }));
+          children.push(WP("Operario: ____________   Firma: ____________   Verificado por: ____________   Firma: ____________", { after: 120 }));
+        });
+      })();
+      const lineasEv = lineasEventosPeriodo($("rgDesde").value, $("rgHasta").value);
+      children.push(WP("Registro de eventos", { bold: true, size: 26, before: 240, after: 80 }));
+      (lineasEv.length ? lineasEv : ["Sin eventos en el periodo."]).forEach(l => children.push(WP(l, { after: 60 })));
+      const ctl = getLotes().filter(l => l.inicioPostura).map(controlLote);
+      children.push(WP("Postura por lote · límites de control", { bold: true, size: 26, before: 240, after: 80 }));
+      ctl.forEach(R => children.push(WP(R.cl == null ? `${R.lote.nombre}: construyendo línea base (${R.nBase} de 15 días).` : `${R.lote.nombre}: línea central ${fmtN(R.cl)} %, límites ${fmtN(R.lcl)}–${fmtN(R.ucl)} % (base desde ${fmtFechaLegible(R.desde)}).${R.alerta ? " Señal de caída: " + R.alerta + "." : " Sin señal de caída."}${R.alertaDato ? " Dato sospechoso: " + R.alertaDato + ". " + MSG_DATO : ""}${R.alertaCambio ? " El proceso subió: " + R.alertaCambio + ". " + MSG_CAMBIO : ""}${R.excl && R.excl.length ? " Días fuera de la línea base: " + R.excl.join(", ") + "." : ""}`, { after: 60 })));
 
       children.push(WP("PARTE B · PROMPT PARA IA", { bold: true, size: 32, before: 360, after: 100 }));
       children.push(WP("Copia todo lo que sigue y pégalo en ChatGPT o Claude para obtener el análisis.", { after: 160 }));
@@ -3060,7 +3179,14 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
       const tz = d.getTimezoneOffset() * 60000;
       return new Date(d - tz).toISOString().slice(0, 10);
     }
-    function huevosReg(r){ return (r.B || 0) + (r.A || 0) + (r.AA || 0) + (r.AAA || 0) + (r.descarte || 0); }
+    // RF-01: destino del huevo que no es venta ni descarte (cuenta en postura, no en descarte)
+    const DESTINOS = [["senuelo", "Señuelo"], ["consumo", "Consumo"], ["regalo", "Regalo"], ["muestra", "Muestra"], ["perdida", "Pérdida"]];
+    function destinosReg(r){ const d = (r && r.destinos) || {}; return DESTINOS.reduce((s, x) => s + (parseInt(d[x[0]], 10) || 0), 0); }
+    function destinosTxt(d){ d = d || {}; return DESTINOS.filter(x => (parseInt(d[x[0]], 10) || 0) > 0).map(x => `${x[1].toLowerCase()} ${d[x[0]]}`).join(", "); }
+    function sumarDestinos(regs){ const o = {}; DESTINOS.forEach(x => o[x[0]] = 0); regs.forEach(r => DESTINOS.forEach(x => o[x[0]] += parseInt(((r.destinos || {})[x[0]]), 10) || 0)); return o; }
+    function leerDestinos(pref){ const o = {}; let n = 0; DESTINOS.forEach(x => { const el = document.getElementById(pref + x[0]); const v = el ? Math.max(0, parseInt(el.value, 10) || 0) : 0; if(v){ o[x[0]] = v; n += v; } }); return n ? o : null; }
+    function ponerDestinos(pref, d){ d = d || {}; let n = 0; DESTINOS.forEach(x => { const el = document.getElementById(pref + x[0]); if(el){ el.value = d[x[0]] ? d[x[0]] : ""; n += d[x[0]] || 0; } }); const b = document.getElementById(pref + "box"); if(b) b.open = n > 0; }
+    function huevosReg(r){ return (r.B || 0) + (r.A || 0) + (r.AA || 0) + (r.AAA || 0) + (r.descarte || 0) + destinosReg(r); }
     function aptosReg(r){ return (r.B || 0) + (r.A || 0) + (r.AA || 0) + (r.AAA || 0); }
 
     // ---------- Gallinas vivas / en postura por fecha ----------
@@ -3155,10 +3281,33 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
       return out;
     }
 
+    // RF-02: el descarte se calcula por lote (descarte real / huevos puestos del lote). El agregado no se usa como indicador.
+    function loteDeReg(r, cache){
+      const L = cache.lotes;
+      if(r.loteId && L.some(l => l.id === r.loteId)) return r.loteId;
+      const k = r.fecha; if(!(k in cache.lay)) cache.lay[k] = lotesEnPostura(r.fecha);
+      return cache.lay[k].length === 1 ? cache.lay[k][0].id : "";
+    }
+    function descarteLotes(regs){
+      const cache = { lotes: getLotes(), lay: {} }, por = {};
+      regs.forEach(r => {
+        const id = loteDeReg(r, cache);
+        const a = por[id] = por[id] || { desc: 0, total: 0, dst: {} };
+        a.desc += r.descarte || 0; a.total += huevosReg(r);
+        DESTINOS.forEach(x => { const v = parseInt((r.destinos || {})[x[0]], 10) || 0; if(v) a.dst[x[0]] = (a.dst[x[0]] || 0) + v; });
+      });
+      return cache.lotes.filter(l => por[l.id] && por[l.id].total > 0).map(l => Object.assign({ lote: l, pct: por[l.id].desc / por[l.id].total * 100 }, por[l.id]))
+        .concat(por[""] && por[""].total ? [Object.assign({ lote: { id: "", nombre: "Sin lote asignado" }, pct: por[""].desc / por[""].total * 100 }, por[""])] : []);
+    }
     function descarteRango(d1, d2){
-      let desc = 0, total = 0;
-      getRegistros().forEach(r => { if(r.fecha >= d1 && r.fecha <= d2){ desc += (r.descarte || 0); total += huevosReg(r); } });
-      return total > 0 ? { pct: desc / total * 100, desc, total } : null;
+      const regs = getRegistros().filter(r => r.fecha >= d1 && r.fecha <= d2);
+      const porLote = descarteLotes(regs);
+      return porLote.length ? { porLote } : null;
+    }
+    function lineasDescarteLotes(regs, pref){
+      const L = descarteLotes(regs);
+      if(!L.length) return [(pref || "") + "Descarte por lote: sin datos"];
+      return L.map(x => `${pref || ""}Descarte ${x.lote.nombre}: ${fmtN(x.pct)} % (${x.desc} de ${x.total} huevos puestos)${destinosTxt(x.dst) ? " · otros destinos, no descarte: " + destinosTxt(x.dst) : ""}`);
     }
     function mortalidad30(hoy){
       if(!getLotes().length) return null;
@@ -3193,11 +3342,13 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
         cubetas: u.resultado ? u.resultado.numCubetas : null
       };
     }
-    function cubetas7(hoy){
-      const d1 = addDias(hoy, -6);
-      return getArmados().filter(a => { const f = fechaLocalISO(a.fecha_armado); return f >= d1 && f <= hoy; })
-        .reduce((s, a) => s + ((a.resultado && a.resultado.numCubetas) || 0), 0);
+    function cubetasRango(d1, d2){
+      const arm = {}, ent = {};
+      getArmados().forEach(a => { const f = fechaLocalISO(a.fecha_armado); if(f >= d1 && f <= d2) arm[f] = (arm[f] || 0) + ((a.resultado && a.resultado.numCubetas) || 0); });
+      getEnt().forEach(e => { const f = e.fechaArmado; if(f && f >= d1 && f <= d2) ent[f] = (ent[f] || 0) + (parseInt(e.cubetas, 10) || 0); });
+      return Array.from(new Set(Object.keys(arm).concat(Object.keys(ent)))).reduce((s, f) => s + Math.max(arm[f] || 0, ent[f] || 0), 0);
     }
+    function cubetas7(hoy){ return cubetasRango(addDias(hoy, -6), hoy); }
     function estadoMallas(){
       let total = 0, sinRev = 0, ocupados = 0;
       puntosMalla().forEach(pt => {
@@ -3763,7 +3914,11 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
       if(!I.nLotes) p.push("Registra tus lotes (Recolección → Aves) para activar postura % y mortalidad.");
       getLotes().filter(l => !l.inicioPostura).forEach(l => p.push(`El lote “${esc(l.nombre)}” aún no pone. Cuando empiece, toca «Ya empezó a poner» en Aves.`));
       if(I.diasSinRegistro != null && I.diasSinRegistro >= 2) p.push(`Hace ${I.diasSinRegistro} días no registras postura.`);
-      if(I.p7 && I.p7prev && I.p7prev.pct - I.p7.pct >= 5) p.push(`La postura bajó ${fmtN(I.p7prev.pct - I.p7.pct)} puntos frente a la semana previa: revisa ración, agua, calor, depredadores y observaciones.`);
+      alertasControl().forEach(R => p.push(`🔴 Postura de ${esc(R.lote.nombre)}: ${R.alerta}. Es una señal real, no ruido: busca la causa y regístrala como evento.`));
+      alertasControlAltas().forEach(R => {
+        if(R.alertaDato) p.push(`🟠 Postura de ${esc(R.lote.nombre)}: ${R.alertaDato}. ${MSG_DATO}`);
+        if(R.alertaCambio) p.push(`🟣 Postura de ${esc(R.lote.nombre)}: ${R.alertaCambio}. ${MSG_CAMBIO}`);
+      });
       if(I.mort30 && I.mort30.pct > META.mortalidadOk) p.push(`Mortalidad sobre la meta (${fmtN(I.mort30.pct, 2)} %): revisa las causas en Bajas y la bioseguridad (mallas, depredadores).`);
       if(I.arm && I.arm.edadMax != null && I.arm.edadMax > META.edadOk) p.push(`En el último armado el huevo más viejo tenía ${I.arm.edadMax} días: empaca primero los días más antiguos o acorta la ventana.`);
       if(I.rut && I.rut.hoy && I.rut.hoy.visita && !I.rut.hoy.sinVisita && !I.rut.hoy.completa) p.push(`Hoy es día de visita: falta completar la lista de Rutina (${I.rut.hoy.resp} de ${I.rut.hoy.total}).`);
@@ -3795,7 +3950,7 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
       // 2. Indicadores
       const t = [];
       t.push(I.p7
-        ? tarjetaInd("Postura total · 7 días", `${fmtN(I.p7.pct)} %`, nivelPostura(I.p7.pct), `Meta ≥ ${META.posturaOk} %<br>${tendencia(I.p7, I.p7prev)}`)
+        ? tarjetaInd("Postura total · 7 días", `${fmtN(I.p7.pct)} %`, "none", `Solo referencia: mezcla lotes de distinta edad. Evalúa cada lote abajo.<br>${tendencia(I.p7, I.p7prev)}`)
         : tarjetaInd("Postura total · 7 días", "—", "none", "Falta lote en postura o registros"));
       t.push(I.pUlt
         ? tarjetaInd("Postura · último día", `${fmtN(I.pUlt.pct)} %`, nivelPostura(I.pUlt.pct), `${fmtFechaLegible(I.ultimoDia)} · ${I.pUlt.gallinas} gallinas`)
@@ -3803,16 +3958,16 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
       t.push(I.mort30
         ? tarjetaInd("Mortalidad · 30 días", `${fmtN(I.mort30.pct, 2)} %`, nivelMenor(I.mort30.pct, META.mortalidadOk, META.mortalidadAlerta), `${I.mort30.n} baja(s) · meta ≤ ${META.mortalidadOk} %`)
         : tarjetaInd("Mortalidad · 30 días", "—", "none", "Registra tus lotes"));
-      t.push(I.desc7
-        ? tarjetaInd("Descarte · 7 días", `${fmtN(I.desc7.pct)} %`, nivelMenor(I.desc7.pct, META.descarteOk, META.descarteAlerta), `${I.desc7.desc} de ${I.desc7.total} huevos · meta ≤ ${META.descarteOk} %`)
-        : tarjetaInd("Descarte · 7 días", "—", "none", "Sin registros"));
+      if(I.desc7) I.desc7.porLote.forEach(x => t.push(tarjetaInd(`Descarte · 7 d · ${esc(x.lote.nombre)}`, `${fmtN(x.pct)} %`, nivelMenor(x.pct, META.descarteOk, META.descarteAlerta),
+          `${x.desc} de ${x.total} huevos · meta ≤ ${META.descarteOk} %${destinosTxt(x.dst) ? "<br>No cuentan: " + esc(destinosTxt(x.dst)) : ""}`)));
+      else t.push(tarjetaInd("Descarte · 7 días", "—", "none", "Sin registros"));
       t.push(I.arm && I.arm.edadMax != null
         ? tarjetaInd("Edad al armar", `${I.arm.edadMax} d`, nivelMenor(I.arm.edadMax, META.edadOk, META.edadAlerta), `Huevo más viejo · promedio ${fmtN(I.arm.edadProm)} d<br>Meta ≤ ${META.edadOk} d (sin remanente)`)
         : tarjetaInd("Edad al armar", "—", "none", "Sin armados"));
       t.push(I.arm && I.arm.sobrantes != null
         ? tarjetaInd("Sobrantes · último armado", `${I.arm.sobrantes}`, "none", `huevos sueltos · promedio de los últimos ${I.arm.nProm}: ${fmtN(I.arm.sobrantesProm, 0)}`)
         : tarjetaInd("Sobrantes · último armado", "—", "none", "Sin armados"));
-      t.push(tarjetaInd("Cubetas armadas · 7 días", `${I.cub7}`, "none", "Para cuadrar con las ventas"));
+      t.push(tarjetaInd("Cubetas armadas · 7 días", `${I.cub7}`, "none", "Armados confirmados o paquetes registrados (lo mayor de cada día)"));
       t.push(I.mallas.total
         ? tarjetaInd("Mallas sin revisar", `${I.mallas.sinRev} / ${I.mallas.total}`, I.mallas.sinRev > 0 ? "bad" : "ok", `Donde están las gallinas (galpón, recreativo y potreros ocupados) con ≥ ${META.diasMalla} días sin revisión · ${I.mallas.ocupados} potrero(s) ocupado(s)`)
         : tarjetaInd("Mallas sin revisar", "—", "none", "Crea tus galpones en Pastoreo"));
@@ -3841,11 +3996,12 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
       // 2c. Rutina de bioseguridad
       const R = I.rut;
       const tr = [
-        R.icb != null ? tarjetaInd("Cumplimiento · 30 días", fmtN(R.icb, 0) + " %", nivelMayor(R.icb, META.icbOk, META.icbAlerta), `${R.aprob} de ${R.prog} visitas con lista aprobada<br>Meta ≥ ${META.icbOk} %${R.sinVisita ? "<br>" + R.sinVisita + " visita(s) cancelada(s), no cuentan" : ""}`)
+        R.icb != null ? tarjetaInd("Bioseguridad (lista anterior) · 30 d", fmtN(R.icb, 0) + " %", nivelMayor(R.icb, META.icbOk, META.icbAlerta), `${R.aprob} de ${R.prog} visitas con lista aprobada<br>Meta ≥ ${META.icbOk} %${R.sinVisita ? "<br>" + R.sinVisita + " visita(s) cancelada(s), no cuentan" : ""}`)
                       : tarjetaInd("Cumplimiento · 30 días", "—", "none", R.nRegs ? "Aún no hay visitas programadas cerradas" : "Llena tu primera lista en Rutina"),
         tarjetaInd("Cobertura · 7 días", R.cob7 + " / 7", "none", "Días con lista completa<br>Sube cuando se delegue a diario"),
       ];
-      if(R.icb != null) tr[0] = `<div data-rutdet="1" style="cursor:pointer; position:relative;">${tr[0]}<div style="position:absolute; top:8px; right:10px; font-size:11px; font-weight:700; color:#1D4ED8;">Ver días ›</div></div>`;
+ (function(){ const CR = cumplimientoRutina30(hoy); tr.unshift(CR ? tarjetaInd("Cumplimiento de la rutina · 30 d", fmtN(CR.pct, 0) + " %", nivelMayor(CR.pct, META.icbOk, META.icbAlerta), `${CR.hechas} de ${CR.total} tareas · ${CR.dias} jornada(s)<br>Rutina completa del operario`) : tarjetaInd("Cumplimiento de la rutina · 30 d", "—", "none", "Empieza cuando se use la Rutina del operario")); })();
+      if(R.icb != null) tr[1] = `<div data-rutdet="1" style="cursor:pointer; position:relative;">${tr[1]}<div style="position:absolute; top:8px; right:10px; font-size:11px; font-weight:700; color:#1D4ED8;">Ver días ›</div></div>`;
       tr.push(
         R.cuid ? tarjetaInd("Cuidador entre visitas", R.cuid.si + " de " + R.cuid.total, "none", "veces cumplió cloro, comida y bebederos") : tarjetaInd("Cuidador entre visitas", "—", "none", "Sin respuestas aún")
       );
@@ -3858,6 +4014,8 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
       if(R.fallas.length) h += `<p style="font-size:12px; color:var(--texto-suave); margin-top:8px;"><b>Tareas con más incumplimientos:</b> ${R.fallas.map(x => esc(x.t.nombre) + " (" + x.n + ")").join("; ")}</p>`;
       h += `</div>`;
 
+      // Revisión de señuelos, gráfica de control y eventos
+      h += renderRevisionDestinos() + renderControlCard() + renderEventosCard();
       // 3. Pendientes
       const pend = pendientes(I);
       h += `<div class="card"><h2><span class="dot"></span>Para mejorar hoy</h2>` +
@@ -3869,9 +4027,9 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
         const f = addDias(hoy, -i);
         const regs = getRegistros().filter(r => r.fecha === f);
         const tot = regs.reduce((s, r) => s + huevosReg(r), 0);
-        const desc = regs.reduce((s, r) => s + (r.descarte || 0), 0);
+        const desc = regs.reduce((s, r) => s + (r.descarte || 0), 0), otros = regs.reduce((s, r) => s + destinosReg(r), 0);
         const p = posturaDia(f);
-        h += `<div class="kv"><span>${fmtFechaLegible(f)}</span><b>${regs.length ? `${tot} huevos${p ? " · " + fmtN(p.pct) + " %" : ""}${desc ? " · " + desc + " desc." : ""}` : "sin registro"}</b></div>`;
+        h += `<div class="kv"><span>${fmtFechaLegible(f)}</span><b>${regs.length ? `${tot} huevos${p ? " · " + fmtN(p.pct) + " %" : ""}${desc ? " · " + desc + " desc." : ""}${otros ? " · " + otros + " otros dest." : ""}` : "sin registro"}</b></div>`;
       }
       h += `</div>`;
 
@@ -3906,7 +4064,8 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
       L.push("");
       L.push("PRODUCCIÓN (7 días)");
       L.push(`- Huevos aptos: ${ap} (AAA ${AAA}, AA ${AA}, A ${A}, B ${B})`);
-      L.push(`- Descarte/rotos: ${de}`);
+      L.push(`- Descarte real: ${de}`);
+      const dstSem = sumarDestinos(regs); if(destinosTxt(dstSem)) L.push(`- Otros destinos (no descarte): ${destinosTxt(dstSem)}`);
       L.push(`- Cubetas armadas: ${I.cub7}`);
       if(I.arm && I.arm.sobrantes != null) L.push(`- Sobrantes del último armado: ${I.arm.sobrantes} huevos`);
       L.push("");
@@ -3914,7 +4073,7 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
       L.push(`- Postura total 7 días: ${I.p7 ? fmtN(I.p7.pct) + " %" : "sin datos"}${I.p7prev ? " (semana previa " + fmtN(I.p7prev.pct) + " %)" : ""}`);
       lineasPosturaLotes(I.p7).forEach(x => L.push(`   · ${x.lote.nombre}: ${fmtN(x.pct)} %${x.arranque ? " (en arranque)" : ""}`));
       L.push(`- Mortalidad 30 días: ${I.mort30 ? fmtN(I.mort30.pct, 2) + " % (" + I.mort30.n + " baja(s))" : "sin datos"}`);
-      L.push(`- Descarte 7 días: ${I.desc7 ? fmtN(I.desc7.pct) + " %" : "sin datos"}`);
+      lineasDescarteLotes(regs, "- ").forEach(x => L.push(x + " (7 días)"));
       L.push(`- Edad de los huevos al armar: ${I.arm && I.arm.edadMax != null ? "más viejo " + I.arm.edadMax + " d, promedio " + fmtN(I.arm.edadProm) + " d" : "sin datos"}`);
       L.push(`- Mallas sin revisar donde están las gallinas (galpón, recreativo y potreros ocupados): ${I.mallas.sinRev} de ${I.mallas.total}`);
       lineasRutina(I.rut).forEach(x => L.push(x));
@@ -3935,7 +4094,7 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
       L.push(`- Postura total últimos 7 días: ${I.p7 ? fmtN(I.p7.pct) + " %" : "sin datos"}${I.p7prev ? " (7 días previos: " + fmtN(I.p7prev.pct) + " %)" : ""}`);
       lineasPosturaLotes(I.p7).forEach(x => L.push(`  * Postura ${x.lote.nombre}: ${fmtN(x.pct)} %${x.arranque ? " (lote en arranque de postura, <28 días: no comparar con la meta)" : ""}`));
       L.push(`- Mortalidad últimos 30 días: ${I.mort30 ? fmtN(I.mort30.pct, 2) + " % (" + I.mort30.n + " baja(s))" : "sin datos"}`);
-      L.push(`- Descarte últimos 7 días: ${I.desc7 ? fmtN(I.desc7.pct) + " %" : "sin datos"}`);
+      lineasDescarteLotes(getRegistros().filter(r => r.fecha >= addDias(I.hoy, -6) && r.fecha <= I.hoy), "- ").forEach(x => L.push(x + " (últimos 7 días)"));
       L.push(`- Edad de los huevos al armar (último armado): ${I.arm && I.arm.edadMax != null ? "más viejo " + I.arm.edadMax + " días, promedio " + fmtN(I.arm.edadProm) + " días" : "sin datos"}`);
       L.push(`- Sobrantes del último armado: ${I.arm && I.arm.sobrantes != null ? I.arm.sobrantes + " huevos" : "sin datos"}; cubetas armadas en 7 días: ${I.cub7}`);
       const bj = getBajas().slice().sort((a, b) => b.fecha.localeCompare(a.fecha)).slice(0, 10);
@@ -4472,7 +4631,8 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
       ind.push(["Postura total · 7 días", I.p7 ? fmtN(I.p7.pct) + " %" : "sin datos", "≥ " + META.posturaOk + " %", I.p7 ? estadoTxt(nivelPostura(I.p7.pct)) : "—"]);
       lineasPosturaLotes(I.p7).forEach(x => ind.push(["   " + x.lote.nombre + " · 7 días", fmtN(x.pct) + " %", "≥ " + META.posturaOk + " %", x.arranque ? "En arranque" : estadoTxt(nivelPostura(x.pct))]));
       ind.push(["Mortalidad · 30 días", I.mort30 ? fmtN(I.mort30.pct, 2) + " % (" + I.mort30.n + " bajas)" : "sin datos", "≤ " + META.mortalidadOk + " %", I.mort30 ? estadoTxt(nivelMenor(I.mort30.pct, META.mortalidadOk, META.mortalidadAlerta)) : "—"]);
-      ind.push(["Descarte · 7 días", I.desc7 ? fmtN(I.desc7.pct) + " %" : "sin datos", "≤ " + META.descarteOk + " %", I.desc7 ? estadoTxt(nivelMenor(I.desc7.pct, META.descarteOk, META.descarteAlerta)) : "—"]);
+      if(I.desc7) I.desc7.porLote.forEach(x => ind.push(["Descarte · 7 días · " + x.lote.nombre, fmtN(x.pct) + " %", "≤ " + META.descarteOk + " %", estadoTxt(nivelMenor(x.pct, META.descarteOk, META.descarteAlerta))]));
+      else ind.push(["Descarte · 7 días", "sin datos", "≤ " + META.descarteOk + " %", "—"]);
       ind.push(["Huevo más viejo al armar", I.arm && I.arm.edadMax != null ? I.arm.edadMax + " días" : "sin datos", "≤ " + META.edadOk + " días", I.arm && I.arm.edadMax != null ? estadoTxt(nivelMenor(I.arm.edadMax, META.edadOk, META.edadAlerta)) : "—"]);
       ind.push(["Sobrantes del último armado", I.arm && I.arm.sobrantes != null ? I.arm.sobrantes + " huevos" : "sin datos", "—", "—"]);
       ind.push(["Cubetas armadas · 7 días", String(I.cub7), "—", "—"]);
@@ -4503,16 +4663,18 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
       if(registros.length){
         const rs = registros.slice().sort((a, b) => (a.fecha + (a.hora || "")).localeCompare(b.fecha + (b.hora || "")));
         const c = { lotes: lotes, bajas: getBajas() };
-        const t = [["Fecha", "Lote", "AAA", "AA", "A", "B", "Aptos", "Descarte", "Observaciones"]];
-        let sAAA = 0, sAA = 0, sA = 0, sB = 0, sD = 0;
+        const t = [["Fecha", "Lote", "AAA", "AA", "A", "B", "Aptos", "Descarte", "Otros destinos", "Observaciones"]];
+        let sAAA = 0, sAA = 0, sA = 0, sB = 0, sD = 0, sO = 0;
         rs.forEach(r => {
           let ln = nombreLote(r.loteId);
           if(!ln){ const lay = lotesEnPostura(r.fecha, c); ln = lay.length === 1 ? lay[0].nombre : "—"; }
-          sAAA += r.AAA || 0; sAA += r.AA || 0; sA += r.A || 0; sB += r.B || 0; sD += r.descarte || 0;
-          t.push([r.fecha, ln, String(r.AAA || 0), String(r.AA || 0), String(r.A || 0), String(r.B || 0), String(aptosReg(r)), String(r.descarte || 0), r.observaciones || ""]);
+          sAAA += r.AAA || 0; sAA += r.AA || 0; sA += r.A || 0; sB += r.B || 0; sD += r.descarte || 0; sO += destinosReg(r);
+          t.push([r.fecha, ln, String(r.AAA || 0), String(r.AA || 0), String(r.A || 0), String(r.B || 0), String(aptosReg(r)), String(r.descarte || 0), destinosTxt(r.destinos) || "—", r.observaciones || ""]);
         });
-        t.push(["TOTAL", "", String(sAAA), String(sAA), String(sA), String(sB), String(sAAA + sAA + sA + sB), String(sD), ""]);
+        t.push(["TOTAL", "", String(sAAA), String(sAA), String(sA), String(sB), String(sAAA + sAA + sA + sB), String(sD), String(sO), ""]);
         out.push(DocxLite.table(t));
+        lineasDescarteLotes(rs, "").forEach(x => out.push(DocxLite.p(x)));
+        out.push(DocxLite.p("El descarte se presenta por lote (descarte real / huevos puestos del lote). Los otros destinos cuentan en la postura pero no en el descarte."));
 
         H("A5. Postura diaria");
         const fechas = Array.from(new Set(rs.map(r => r.fecha))).sort();
@@ -4651,7 +4813,7 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
           if(!ok) return;
           // Respaldos viejos no traen el FOR-SAN-01: en ese caso se conservan los registros de agua actuales
           // Secciones nuevas que un respaldo viejo no trae: se conservan las actuales
-          const NUEVAS = ["avicola_forsan", "avicola_vacunas", "avicola_vacunas_cfg", "avicola_mallas_fijos", "avicola_pesajes", "avicola_pesaje_cfg"];
+          const NUEVAS = ["avicola_forsan", "avicola_vacunas", "avicola_vacunas_cfg", "avicola_mallas_fijos", "avicola_pesajes", "avicola_pesaje_cfg", "avicola_eventos", "avicola_control_cfg", "avicola_op_cfg", "avicola_op_dias"];
           const guardadas = {};
           NUEVAS.forEach(k => { const v = localStorage.getItem(k); if(v != null && typeof obj.datos[k] !== "string") guardadas[k] = v; });
           try{
@@ -5426,12 +5588,25 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
     // =====================================================================
     // INICIO: cuadros grandes con el estado del día; cada sección se abre en pantalla completa con "‹ Inicio"
     // =====================================================================
+    // Abre Recolección en un modo: "rutina" (solo registro y armado), "aves" o "entregas" (solo esa parte), "" (completa)
+    function abrirProd(modo, sub){
+      window.__pmodo = modo || "";
+      const b = document.querySelector('nav [data-view="view-produccion"]'); if(b) b.click();
+      const sb = document.querySelector('.sub-tab-btn[data-sub="' + (sub || "sub-recoleccion") + '"]'); if(sb) switchSubTab(sub || "sub-recoleccion", sb);
+      const T = { rutina: sub === "sub-armado" ? "📦 Armar cubetas" : "🥚 Registrar recolección", rutinarev: sub === "sub-armado" ? "📦 Armar cubetas" : "🥚 Recolección", aves: "🐔 Aves", entregas: "📦 Entregas" };
+      if(T[modo]) $("hdrTitulo").textContent = T[modo];
+    }
+    document.addEventListener("click", function(e){
+      if(e.target && e.target.id === "volverRutina"){ const b = document.querySelector('nav [data-view="view-operario"]'); if(b) b.click(); }
+    });
     const SECCIONES = [
-      { view: "view-produccion", ic: "🥚", nm: "Recolección" },
-      { view: "view-rutina", ic: "✅", nm: "Rutina" },
+      { view: "view-operario", ic: "🧑‍🌾", nm: "Rutina del operario" },
+      { view: "view-produccion", modo: "aves", sub: "sub-aves", key: "aves", ic: "🐔", nm: "Aves" },
+      { view: "view-produccion", modo: "completo", sub: "sub-recoleccion", key: "view-produccion", ic: "🥚", nm: "Recolección" },
       { view: "view-agua", ic: "💧", nm: "Agua" },
       { view: "view-pastoreo", ic: "🌿", nm: "Pastoreo" },
       { view: "view-suplementacion", ic: "💉", nm: "Plan sanitario" },
+      { view: "view-produccion", modo: "entregas", sub: "sub-entregas", key: "entregas", ic: "📦", nm: "Entregas" },
       { view: "view-yegua", ic: "🐴", nm: "Lucero" },
       { view: "view-tablero", ic: "📈", nm: "Tablero", ancho: true }
     ];
@@ -5449,6 +5624,20 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
           if(porArmar) t.push(`${porArmar} día(s) por armar`);
           if(porEntregar) t.push(`${porEntregar} paquete(s) por entregar`);
           return { t: t.join(" · "), n: hoyR.length ? "ok" : "warn" };
+        }
+        if(view === "aves"){
+          const L = getLotes(); if(!L.length) return { t: "Registra tus lotes", n: "warn" };
+          const pp = progPesajes().filter(x => diasEntre(hoy, x.fSig) <= 0).length;
+          return { t: `${gallinasVivas(hoy)} gallinas · ${L.length} lote(s)${pp ? " · ⚖️ pesaje pendiente" : ""}`, n: pp ? "warn" : "ok" };
+        }
+        if(view === "entregas"){
+          const pe = getEnt().filter(x => !x.entregado);
+          return pe.length ? { t: `${pe.length} paquete(s) por entregar`, n: pe.some(x => diasEntre(x.fechaViejo || x.fechaArmado, hoy) > ENTREGA_OK) ? "bad" : "warn" } : { t: "Todo entregado", n: "ok" };
+        }
+        if(view === "view-operario"){
+          const c = cumplimientoDia(hoy), x = siguienteTarea(hoy);
+          if(!c.cerradas) return { t: `Hoy: ${c.total} tareas${x ? " · empieza con " + x.t.nombre.toLowerCase() : ""}`, n: "warn" };
+          return { t: `Hoy: ${c.hechas} de ${c.total}${x ? " · sigue: " + x.t.nombre.toLowerCase() : " · terminada"}`, n: x ? "warn" : (c.hechas === c.total ? "ok" : "bad") };
         }
         if(view === "view-rutina"){
           const cfg = getRutCfg();
@@ -5486,15 +5675,18 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
         }
         if(view === "view-tablero"){
           const I = calcIndicadores();
-          return I.p7 ? { t: `Postura 7 días: ${fmtN(I.p7.pct)} %${I.mallas && I.mallas.sinRev ? " · " + I.mallas.sinRev + " malla(s) sin revisar" : ""}`, n: nivelPostura(I.p7.pct) } : { t: "Indicadores y respaldo", n: "none" };
+          const PL = lineasPosturaLotes(I.p7), al = alertasControl().length + alertasControlAltas().length;
+          return PL.length ? { t: "Postura 7 d · " + PL.map(x => x.lote.nombre.replace(/^Lote \d+,?\s*/i, "") + " " + fmtN(x.pct, 0) + " %" + (x.arranque ? " (arranque)" : "")).join(" · ") + (al ? " · 🔴 señal en la gráfica" : ""),
+            n: al ? "bad" : (PL.filter(x => !x.arranque).every(x => nivelPostura(x.pct) === "ok") ? "ok" : "warn") } : { t: "Indicadores y respaldo", n: "none" };
         }
       }catch(err){ /* si algo falla, el cuadro se muestra sin estado */ }
       return { t: "", n: "none" };
     }
     function renderInicio(){
       const root = $("inicioRoot"); if(!root) return;
-      root.innerHTML = `<div class="home-grid">${SECCIONES.map(s => { const e = estadoSeccion(s.view);
-        return `<button type="button" class="home-tile ${s.ancho ? "ancho" : ""}" data-home="${s.view}"><span class="pt ${e.n}"></span><div class="ic">${s.ic}</div><div class="nm">${s.nm}</div><div class="es ${e.n}">${esc(e.t)}</div></button>`; }).join("")}</div>`;
+      root.innerHTML = `<div class="home-grid">${SECCIONES.map(s => { const e = estadoSeccion(s.key || s.view);
+        return `<button type="button" class="home-tile ${s.ancho ? "ancho" : ""}" data-home="${s.view}" ${s.modo ? `data-modo="${s.modo}" data-sub="${s.sub}"` : ""}><span class="pt ${e.n}"></span><div class="ic">${s.ic}</div><div class="nm">${s.nm}</div><div class="es ${e.n}">${esc(e.t)}</div></button>`; }).join("")}</div>
+        <button type="button" class="home-ev" data-ev="nuevo">📌 Registrar un evento (falla, clima, alimento…)</button>`;
     }
     function irInicio(){
       document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
@@ -5509,7 +5701,8 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
       const sec = SECCIONES.find(x => x.view === b.dataset.view);
       const yaEn = document.body.classList.contains("en-sec");
       document.body.classList.add("en-sec");
-      $("hdrTitulo").textContent = sec ? sec.ic + " " + sec.nm : b.textContent;
+      document.body.dataset.pmodo = b.dataset.view === "view-produccion" ? (window.__pmodo || "") : ""; window.__pmodo = "";
+      $("hdrTitulo").textContent = b.dataset.view === "view-produccion" ? "🥚 Recolección" : (sec ? sec.ic + " " + sec.nm : b.textContent);
       if(b.dataset.view === "view-pastoreo"){ nav.galponId = null; nav.potreroId = null; nav.admin = false; renderPastoreo(); }
       try{ if(yaEn) history.replaceState({ sec: b.dataset.view }, ""); else history.pushState({ sec: b.dataset.view }, ""); }catch(err){}
       window.scrollTo(0, 0);
@@ -5517,6 +5710,7 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
     document.addEventListener("click", function(e){
       const t = e.target.closest ? e.target.closest("[data-home]") : null;
       if(!t) return;
+      if(t.dataset.modo){ abrirProd(t.dataset.modo, t.dataset.sub); return; }
       const b = document.querySelector('nav [data-view="' + t.dataset.home + '"]');
       if(b) b.click();
     });
@@ -5543,7 +5737,19 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
     const LS_PES = "avicola_pesajes", LS_PESCFG = "avicola_pesaje_cfg", LS_PESBOR = "avicola_pesaje_borrador";
     function getPesajes(){ const a = loadJSON(LS_PES, []); return Array.isArray(a) ? a.filter(x => x && x.fecha && Array.isArray(x.pesos)) : []; }
     function setPesajes(a){ guardarLS(LS_PES, a); }
-    function getPesCfg(){ const c = loadJSON(LS_PESCFG, null) || {}; const d = parseInt(c.cadaDias, 10); return { cadaDias: isNaN(d) || d < 0 ? 14 : d }; }
+    // RF-04: periodicidad del pesaje. Por defecto mensual: el vencimiento cae el mismo día del mes siguiente.
+    function getPesCfg(){
+      const c = loadJSON(LS_PESCFG, null) || {}; const d = parseInt(c.cadaDias, 10);
+      const periodo = c.periodo === "dias" || c.periodo === "no" ? c.periodo : "mensual";
+      return { periodo, cadaDias: isNaN(d) || d <= 0 ? 30 : d };
+    }
+    function addMeses(f, n){
+      const p = String(f).split("-").map(Number); const y = p[0], m = p[1] - 1 + n, d = p[2];
+      const ult = new Date(y, m + 1, 0).getDate(), x = new Date(y, m, Math.min(d, ult));
+      return x.getFullYear() + "-" + String(x.getMonth() + 1).padStart(2, "0") + "-" + String(x.getDate()).padStart(2, "0");
+    }
+    function pesSiguiente(f){ const c = getPesCfg(); return c.periodo === "mensual" ? addMeses(f, 1) : c.periodo === "dias" ? addDias(f, c.cadaDias) : null; }
+    function pesTextoCfg(){ const c = getPesCfg(); return c.periodo === "mensual" ? "mensual (mismo día del mes siguiente)" : c.periodo === "dias" ? "cada " + c.cadaDias + " días" : "desactivado"; }
     function kg(n, d){ return n == null || isNaN(n) ? "—" : Number(n).toFixed(d == null ? 2 : d).replace(".", ","); }
     function statsPesos(ps){
       const v = (ps || []).map(Number).filter(x => x > 0);
@@ -5563,11 +5769,11 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
     }
     // Aviso: a cada lote ya pesado le toca otra vez a los N días (configurable; 0 = sin aviso)
     function progPesajes(){
-      const cada = getPesCfg().cadaDias; if(!cada) return [];
+      if(getPesCfg().periodo === "no") return [];
       return getLotes().map(l => {
         const u = getPesajes().filter(x => x.loteId === l.id).sort((a, b) => (b.fecha + (b.creado || "")).localeCompare(a.fecha + (a.creado || "")))[0];
         if(!u || u.sigHecha) return null;
-        return { kind: "pes", id: u.id, rec: u, fSig: addDias(u.fecha, cada), aviso: 2, icono: "⚖️", cab: l.nombre, titulo: "Pesaje de aves", det: "", tab: "view-produccion" };
+        return { kind: "pes", id: u.id, rec: u, fSig: pesSiguiente(u.fecha), aviso: 2, icono: "⚖️", cab: l.nombre, titulo: "Pesaje de aves", det: "", tab: "view-produccion" };
       }).filter(Boolean);
     }
 
@@ -5654,7 +5860,7 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
       let h = `<div class="card"><h2><span class="dot"></span>⚖️ Pesaje de aves</h2>
         ${bor && bor.pesos && bor.pesos.length ? `<div class="banner sub2">Tienes un pesaje sin guardar (${bor.pesos.length} aves).</div>` : ""}
         <button class="btn btn-primary" data-pes="abrir" style="min-height:50px;">⚖️ ${bor && bor.pesos && bor.pesos.length ? "Continuar pesaje" : "Pesar ahora"}</button>
-        <div style="font-size:12px; color:var(--texto-suave); margin-top:8px;">Aviso: ${cfg.cadaDias ? "cada " + cfg.cadaDias + " días desde el último pesaje de cada lote" : "desactivado"} · <a href="#" data-pes="cfg">cambiar</a></div>`;
+        <div style="font-size:12px; color:var(--texto-suave); margin-top:8px;">Aviso: ${pesTextoCfg()} desde el último pesaje de cada lote · <a href="#" data-pes="cfg">cambiar</a></div>`;
       lst.slice(0, 8).forEach(x => {
         const s = statsPesos(x.pesos), nu = nivelUnif(s.unif);
         h += `<div class="item-row" style="margin-top:8px;"><div style="display:flex; justify-content:space-between; gap:8px;"><b>${fmtFechaLegible(x.fecha)} · ${esc(loteNom(x.loteId))}</b>
@@ -5678,10 +5884,14 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
       else if(a === "borrar"){ const id = pes.id; confirmar("¿Eliminar este pesaje?").then(ok => { if(!ok) return; setPesajes(getPesajes().filter(x => x.id !== id)); pes = null; cerrarModal("modalPesaje"); showToast("🗑️ Pesaje eliminado", "ok"); renderAves(); refrescarTrasProg(); }); }
       else if(a === "cfg"){
         e.preventDefault();
+        const OPC = ["Mensual (mismo día del mes siguiente)", "Cada cierto número de días", "Sin aviso"], cf = getPesCfg();
         openFormModal({ title: "⚖️ Frecuencia del pesaje", saveLabel: "💾 Guardar",
-          fields: [{ key: "dias", label: "Avisar cada cuántos días (0 = sin aviso)", type: "number" }],
-          values: { dias: getPesCfg().cadaDias },
-          onSave: function(out){ const d = parseInt(out.dias, 10); if(isNaN(d) || d < 0){ showToast("Escribe un número de días", "err"); return false; } saveJSON(LS_PESCFG, { cadaDias: d }); renderAves(); refrescarTrasProg(); } });
+          fields: [{ key: "per", label: "Periodicidad", type: "select", options: OPC }, { key: "dias", label: "Días (solo si escoges «cada cierto número de días»)", type: "number" }],
+          values: { per: cf.periodo === "mensual" ? OPC[0] : cf.periodo === "dias" ? OPC[1] : OPC[2], dias: cf.cadaDias },
+          onSave: function(out){
+            const per = out.per === OPC[1] ? "dias" : out.per === OPC[2] ? "no" : "mensual", d = parseInt(out.dias, 10);
+            if(per === "dias" && (isNaN(d) || d <= 0)){ showToast("Escribe el número de días", "err"); return false; }
+            saveJSON(LS_PESCFG, { periodo: per, cadaDias: per === "dias" ? d : 30 }); renderAves(); refrescarTrasProg(); } });
       }
     });
     document.addEventListener("click", function(e){ if(e.target.closest && e.target.closest("#modalPesaje .modal-header button")) setTimeout(renderAves, 0); });
@@ -5693,6 +5903,906 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
         .map(x => lineaPesaje(x) + ` · pesos (kg): ${x.pesos.map(p => kg(p)).join("; ")}${x.obs ? " · Obs: " + x.obs : ""}`);
     }
 
+    // =====================================================================
+    // RF-05 · REGISTRO DE EVENTOS (fecha, qué pasó, qué lote) y RF-03 · CONTROL DE POSTURA POR LOTE
+    // Claves: avicola_eventos, avicola_control_cfg
+    // =====================================================================
+    const LS_EV = "avicola_eventos", LS_CTRL = "avicola_control_cfg";
+    const EV_TIPOS = [["vacuna", "💉", "Vacunación"], ["falla", "⚠️", "Falla (agua, luz, equipo)"], ["alimento", "🌾", "Cambio de alimento"], ["potrero", "🌿", "Cambio de potrero"],
+      ["clima", "🌧️", "Clima atípico"], ["metodo", "📏", "Cambio de método o instrumento"], ["depredador", "🦊", "Depredador"], ["otro", "📝", "Otro"]];
+    function evTipo(k){ return EV_TIPOS.find(t => t[0] === k) || EV_TIPOS[EV_TIPOS.length - 1]; }
+    function getEventos(){ const a = loadJSON(LS_EV, []); return Array.isArray(a) ? a.filter(x => x && x.fecha && x.tipo) : []; }
+    function setEventos(a){ guardarLS(LS_EV, a); }
+    // Eventos que la app ya conoce por otros registros (se muestran en la línea de tiempo sin volver a digitarlos)
+    function eventosAuto(){
+      const out = [];
+      getVacunas().forEach(v => out.push({ id: "v_" + v.id, fecha: v.fecha, tipo: "vacuna", loteId: v.loteId, nota: v.vacuna, auto: true }));
+      const lotes = getLotes();
+      getOcup().forEach(o => {
+        const ls = lotes.filter(l => l.galponId === o.galponId).map(l => l.id);
+        const lbl = potreroLbl(o.galponId, o.potreroId);
+        (ls.length ? ls : [""]).forEach(lid => {
+          out.push({ id: "oi_" + o.id + lid, fecha: o.fechaIngreso, tipo: "potrero", loteId: lid, nota: "Entran a " + lbl, auto: true });
+          if(o.fechaSalida) out.push({ id: "os_" + o.id + lid, fecha: o.fechaSalida, tipo: "potrero", loteId: lid, nota: "Salen de " + lbl, auto: true });
+        });
+      });
+      return out;
+    }
+    function todosEventos(){ return getEventos().concat(eventosAuto()).sort((a, b) => a.fecha.localeCompare(b.fecha)); }
+    function eventosDeLote(loteId){ return todosEventos().filter(e => !e.loteId || e.loteId === loteId); }
+    function lineaEvento(e){ const t = evTipo(e.tipo); return `${fmtFechaLegible(e.fecha)} · ${t[1]} ${t[2]}${e.loteId ? " · " + loteNom(e.loteId) : " · todos los lotes"}${e.nota ? " · " + e.nota : ""}${e.auto ? " (automático)" : ""}`; }
+    function lineasEventosPeriodo(d, h){ return todosEventos().filter(e => (!d || e.fecha >= d) && (!h || e.fecha <= h)).map(lineaEvento); }
+    // Primer evento: el cambio de método de este ajuste (los % de descarte antes y después no son comparables)
+    (function(){
+      try{
+        if(localStorage.getItem("avicola_eventos_v1")) return;
+        const a = getEventos();
+        a.push({ id: uid(), fecha: todayISO(), tipo: "metodo", loteId: "", creado: new Date().toISOString(), sistema: true,
+          nota: "CordiApp: el descarte deja de incluir señuelos, consumo, regalo, muestra y pérdida, y se calcula por lote (RF-01, RF-02). La alerta de postura pasa a límites de control (RF-03). El % de descarte desde hoy no es comparable con el anterior." });
+        setEventos(a); localStorage.setItem("avicola_eventos_v1", "1");
+      }catch(e){}
+    })();
+
+    // ---------- Formulario rápido de evento (< 30 s: tipo, lote, listo) ----------
+    let evEd = null;
+    function abrirEvento(id){
+      const r = id ? getEventos().find(x => x.id === id) : null;
+      evEd = r ? Object.assign({}, r) : { id: "", fecha: todayISO(), tipo: "", loteId: "", nota: "" };
+      renderEvento();
+      $("modalEvento").classList.add("show");
+      $("modalEvento").querySelector(".modal-content").scrollTop = 0;
+    }
+    function renderEvento(){
+      const b = $("eventoBody"); if(!b || !evEd) return;
+      const lotes = getLotes();
+      b.innerHTML = `<div class="form-group"><label>¿Qué pasó?</label><div class="ev-tipos">${EV_TIPOS.map(t => `<button type="button" data-ev="tipo" data-v="${t[0]}" class="${evEd.tipo === t[0] ? "on" : ""}"><span>${t[1]}</span>${t[2]}</button>`).join("")}</div></div>
+        <div class="form-group"><label>¿A qué lote afecta?</label><div class="fs-seg">${[["", "Todos"]].concat(lotes.map(l => [l.id, l.nombre])).map(o => `<button type="button" data-ev="lote" data-v="${o[0]}" class="${evEd.loteId === o[0] ? "on" : ""}">${esc(o[1])}</button>`).join("")}</div></div>
+        <div class="form-group"><label>Fecha</label><input type="date" id="evF" value="${evEd.fecha}"></div>
+        <div class="form-group"><label>Detalle (opcional)</label><input type="text" id="evNota" value="${esc(evEd.nota || "")}" placeholder="Ej: se fue la luz 6 horas"></div>
+        <button type="button" class="btn btn-primary" data-ev="guardar" style="min-height:52px; font-size:17px;">💾 Guardar evento</button>
+        ${evEd.id ? `<button type="button" class="btn btn-danger" data-ev="borrar" style="margin-top:8px;">🗑️ Eliminar evento</button>` : ""}`;
+    }
+    function leerEvForm(){ if($("evF")) evEd.fecha = $("evF").value || evEd.fecha; if($("evNota")) evEd.nota = $("evNota").value; }
+    function renderEventosCard(){
+      const ev = todosEventos().slice().reverse();
+      let h = `<div class="card" id="cardEventos"><h2><span class="dot"></span>📌 Registro de eventos</h2>
+        <p style="font-size:12px; color:var(--texto-suave); margin-bottom:8px;">Todo lo que pueda explicar un cambio en las gráficas: fallas, alimento, clima, cambios de método o de instrumento. Las vacunas y los cambios de potrero entran solos.</p>
+        <button type="button" class="btn btn-primary" data-ev="nuevo" style="margin-bottom:8px;">➕ Registrar evento</button>`;
+      if(!ev.length) h += `<div class="empty-msg">Sin eventos.</div>`;
+      ev.slice(0, 15).forEach(e => {
+        h += `<div class="item-row" style="display:flex; gap:8px; align-items:center;"><div style="flex:1; font-size:13px;">${esc(lineaEvento(e))}</div>
+          ${e.auto ? "" : `<button type="button" class="btn btn-sec btn-sm" style="width:auto;" data-ev="editar" data-id="${e.id}">✏️</button>`}</div>`;
+      });
+      return h + `</div>`;
+    }
+    document.addEventListener("click", function(e){
+      const el = e.target.closest ? e.target.closest("[data-ev]") : null; if(!el) return;
+      const a = el.dataset.ev;
+      if(a === "nuevo") abrirEvento(null);
+      else if(a === "editar") abrirEvento(el.dataset.id);
+      else if(a === "tipo"){ leerEvForm(); evEd.tipo = el.dataset.v; renderEvento(); }
+      else if(a === "lote"){ leerEvForm(); evEd.loteId = el.dataset.v; renderEvento(); }
+      else if(a === "guardar"){
+        leerEvForm();
+        if(!evEd.tipo){ showToast("Toca qué pasó", "err"); return; }
+        if(!evEd.fecha || evEd.fecha > todayISO()){ showToast("Revisa la fecha", "err"); return; }
+        const arr = getEventos(), r = { id: evEd.id || uid(), fecha: evEd.fecha, tipo: evEd.tipo, loteId: evEd.loteId || "", nota: (evEd.nota || "").trim(), creado: evEd.creado || new Date().toISOString() };
+        const i = arr.findIndex(x => x.id === r.id); if(i >= 0) arr[i] = Object.assign({}, arr[i], r); else arr.push(r);
+        setEventos(arr); cerrarModal("modalEvento"); showToast("📌 Evento guardado", "ok"); refrescarTrasEvento();
+      }
+      else if(a === "borrar"){ const id = evEd.id; confirmar("¿Eliminar este evento?").then(ok => { if(!ok) return; setEventos(getEventos().filter(x => x.id !== id)); cerrarModal("modalEvento"); refrescarTrasEvento(); }); }
+    });
+    function refrescarTrasEvento(){
+      if($("view-tablero").classList.contains("active")) renderTablero();
+      if($("view-inicio").classList.contains("active")) renderInicio();
+    }
+
+    // ---------- RF-03 · Gráfica de comportamiento (X individuales) de la postura diaria por lote ----------
+    // Límites = promedio ± 2,66 × rango móvil promedio de la línea base (primeros 30 días desde su inicio).
+    // Señal de caída: un punto bajo el límite inferior, u 8 días seguidos bajo la línea central.
+    function getCtrlCfg(){ const c = loadJSON(LS_CTRL, {}); return c && typeof c === "object" ? c : {}; }
+    function edadLoteSem(l, f){ if(!l || !l.fechaLlegada || l.edadSemanas == null || l.edadSemanas === "") return null; return (parseFloat(l.edadSemanas) || 0) + diasEntre(l.fechaLlegada, f) / 7; }
+    function seriePosturaLote(loteId){
+      const fechas = Array.from(new Set(getRegistros().map(r => r.fecha))).sort(), out = [];
+      fechas.forEach(f => { const p = posturaDia(f); const x = p && p.porLote && p.porLote[loteId]; if(x && x.gallinas > 0) out.push({ f, v: x.huevos / x.gallinas * 100 }); });
+      return out;
+    }
+    function controlLote(l){
+      const R = controlLoteCalc(l), hoy = todayISO();
+      const imp = R.serie.filter(p => p.f < hoy && diasEntre(p.f, hoy) <= 7 && p.v > 100).pop();
+      if(imp) R.alertaDato = `el ${fmtFechaLegible(imp.f)} la postura dio ${fmtN(imp.v)} %, más de una postura por gallina: es imposible`;
+      return R;
+    }
+    // Una sola edad marca el fin del arranque: sirve para callar las alertas y para empezar la línea base
+    const SEM_ESTABLE = 26;
+    function fechaSemEstable(l){
+      if(!l || !l.fechaLlegada || l.edadSemanas == null || l.edadSemanas === "" || isNaN(parseFloat(l.edadSemanas))) return null;
+      return addDias(l.fechaLlegada, Math.round((SEM_ESTABLE - parseFloat(l.edadSemanas)) * 7));
+    }
+    function controlLoteCalc(l, opc){
+      const serie = seriePosturaLote(l.id), cfg = (opc && opc.sinCfg) ? {} : (getCtrlCfg()[l.id] || {}), hoy = todayISO();
+      const ed = edadLoteSem(l, hoy);
+      // La línea base por defecto empieza en la más tardía de: primer registro, 28 días de postura, y la semana SEM_ESTABLE
+      const finArr = l.inicioPostura ? addDias(l.inicioPostura, 28) : null;
+      const desde0 = (serie[0] && serie[0].f) || null;
+      const f26 = (opc && opc.sinF26) ? null : fechaSemEstable(l);
+      const cand = [desde0, finArr, f26].filter(Boolean).sort(), desdeAuto = desde0 ? cand[cand.length - 1] : null;
+      const R = { lote: l, serie, desde: cfg.desde || desdeAuto, f26, arranque: (ed != null && ed < SEM_ESTABLE) || enArranque(l), edad: ed };
+      const excl = Array.isArray(cfg.excl) ? cfg.excl : []; R.excl = excl;
+      serie.forEach(p => { p.excluido = excl.indexOf(p.f) >= 0; });
+      const base = serie.filter(p => p.f >= R.desde && !p.excluido).slice(0, 30);
+      R.nBase = base.length;
+      if(base.length < 15) return R;
+      const cl = base.reduce((s, p) => s + p.v, 0) / base.length;
+      let mr = 0; for(let i = 1; i < base.length; i++) mr += Math.abs(base[i].v - base[i - 1].v); mr /= (base.length - 1);
+      R.cl = cl; R.ucl = cl + 2.66 * mr; R.lcl = Math.max(0, cl - 2.66 * mr); R.baseHasta = base[base.length - 1].f;
+      // Señales sobre los puntos desde el inicio de la línea base
+      const pts = serie.filter(p => p.f >= R.desde);
+      let run = 0, lado = 0;
+      pts.forEach(p => {
+        p.fuera = p.v < R.lcl ? "bajo" : p.v > R.ucl ? "alto" : "";
+        const s = p.v < cl ? -1 : p.v > cl ? 1 : 0;
+        if(s !== 0 && s === lado) run++; else { lado = s; run = s ? 1 : 0; }
+        p.racha = run >= 8 ? (lado < 0 ? "bajo" : "alto") : "";
+      });
+      // Solo días cerrados: el registro de hoy puede estar incompleto
+      const cerrados = pts.filter(p => p.f < hoy), ult = cerrados[cerrados.length - 1];
+      if(ult && !R.arranque && diasEntre(ult.f, hoy) <= 7){
+        if(ult.fuera === "bajo") R.alerta = `el ${fmtFechaLegible(ult.f)} la postura (${fmtN(ult.v)} %) quedó bajo el límite inferior (${fmtN(R.lcl)} %)`;
+        else if(ult.racha === "bajo") R.alerta = `lleva 8 días o más seguidos bajo su línea central (${fmtN(cl)} %)`;
+        if(ult.fuera === "alto") R.alertaDato = `el ${fmtFechaLegible(ult.f)} la postura (${fmtN(ult.v)} %) pasó el límite superior (${fmtN(R.ucl)} %)`;
+        if(ult.racha === "alto") R.alertaCambio = `lleva 8 días o más seguidos sobre su línea central (${fmtN(cl)} %)`;
+      }
+      return R;
+    }
+    function graficaControlSVG(R){
+      const pts = R.serie.slice(-60); if(pts.length < 2) return `<div class="empty-msg">Aún no hay suficientes días.</div>`;
+      const W = 340, H = 150, pl = 30, pr = 6, pt = 18, pb = 18;
+      const vals = pts.map(p => p.v).concat(R.cl != null ? [R.ucl, R.lcl] : []);
+      let mn = Math.min.apply(null, vals), mx = Math.max.apply(null, vals); if(mx - mn < 10){ mn -= 5; mx += 5; } mn = Math.max(0, mn);
+      const X = i => pl + i * (W - pl - pr) / (pts.length - 1), Y = v => pt + (mx - v) * (H - pt - pb) / (mx - mn);
+      let g = `<svg viewBox="0 0 ${W} ${H}" width="100%" style="display:block; background:#fff; border:1px solid var(--borde); border-radius:10px;">`;
+      [mx, (mx + mn) / 2, mn].forEach(v => g += `<text x="2" y="${Y(v) + 3}" font-size="8" fill="#6C757D">${Math.round(v)}%</text>`);
+      if(R.cl != null){
+        [[R.ucl, "#DC2626", "LCS"], [R.cl, "#16A34A", "LC"], [R.lcl, "#DC2626", "LCI"]].forEach(x => g += `<line x1="${pl}" x2="${W - pr}" y1="${Y(x[0])}" y2="${Y(x[0])}" stroke="${x[1]}" stroke-width="1" stroke-dasharray="4 3"/><text x="${W - pr - 2}" y="${Y(x[0]) - 2}" font-size="7" fill="${x[1]}" text-anchor="end">${x[2]} ${fmtN(x[0])}</text>`);
+      }
+      // Eventos sobre la línea de tiempo
+      const evs = eventosDeLote(R.lote.id).filter(e => e.fecha >= pts[0].f && e.fecha <= pts[pts.length - 1].f);
+      evs.forEach(e => {
+        let i = pts.findIndex(p => p.f >= e.fecha); if(i < 0) i = pts.length - 1;
+        g += `<line x1="${X(i)}" x2="${X(i)}" y1="${pt - 4}" y2="${H - pb}" stroke="#7C3AED" stroke-width="1" stroke-dasharray="2 2" opacity="0.7"/><text x="${X(i)}" y="${pt - 6}" font-size="9" text-anchor="middle">${evTipo(e.tipo)[1]}</text>`;
+      });
+      g += `<polyline fill="none" stroke="#2563EB" stroke-width="1.5" points="${pts.map((p, i) => X(i) + "," + Y(p.v)).join(" ")}"/>`;
+      pts.forEach((p, i) => {
+        if(p.excluido){ g += `<circle cx="${X(i)}" cy="${Y(p.v)}" r="3.4" fill="#fff" stroke="#6B7280" stroke-width="1.4"/><line x1="${X(i) - 2.5}" y1="${Y(p.v) - 2.5}" x2="${X(i) + 2.5}" y2="${Y(p.v) + 2.5}" stroke="#6B7280" stroke-width="1.2"/>`; return; }
+        const sen = p.fuera || p.racha; g += `<circle cx="${X(i)}" cy="${Y(p.v)}" r="${sen ? 2.8 : 1.8}" fill="${sen ? (p.fuera === "alto" ? "#EA580C" : p.racha === "alto" ? "#7C3AED" : "#DC2626") : "#2563EB"}"/>`;
+      });
+      g += `<text x="${pl}" y="${H - 4}" font-size="8" fill="#6C757D">${fmtFechaLegible(pts[0].f)}</text><text x="${W - pr}" y="${H - 4}" font-size="8" fill="#6C757D" text-anchor="end">${fmtFechaLegible(pts[pts.length - 1].f)}</text></svg>`;
+      return g;
+    }
+    function renderControlCard(){
+      const lotes = getLotes().filter(l => l.inicioPostura);
+      let h = `<div class="card" id="cardControl"><h2><span class="dot"></span>📈 Postura por lote · gráfica de control</h2>
+        <p style="font-size:12px; color:var(--texto-suave); margin-bottom:8px;">Cada lote con sus propios límites. Rojo = señal de caída, naranja = dato sospechoso (sobre el límite o más de 100 %), morado = el proceso subió (8 días seguidos sobre la línea central); lo demás es variación normal. ⊘ = día fuera de la línea base. 📌 = eventos.</p>`;
+      if(!lotes.length) return h + `<div class="empty-msg">Ningún lote en postura.</div></div>`;
+      lotes.forEach(l => {
+        const R = controlLote(l);
+        h += `<div style="font-weight:800; margin:12px 0 4px;">🐔 ${esc(l.nombre)}${R.edad != null ? ` <span style="font-weight:500; font-size:12px; color:var(--texto-suave);">· ~${Math.round(R.edad)} semanas</span>` : ""}</div>`;
+        h += graficaControlSVG(R);
+        if(R.cl == null) h += `<div style="font-size:12px; color:var(--texto-suave); margin-top:4px;">Construyendo la línea base: ${R.nBase} de 15 días mínimos desde ${R.desde ? fmtFechaLegible(R.desde) : "—"}.</div>`;
+        else h += `<div style="font-size:12px; color:var(--texto-suave); margin-top:4px;">Línea central ${fmtN(R.cl)} % · límites ${fmtN(R.lcl)}–${fmtN(R.ucl)} % · base ${fmtFechaLegible(R.desde)} a ${fmtFechaLegible(R.baseHasta)}${R.arranque ? " · lote en arranque (menos de 26 semanas): sin alerta de caída" : ""}</div>`;
+        if(R.alerta) h += `<div class="banner" style="margin-top:6px; background:#FEE2E2; color:#991B1B;">🔴 Señal de caída: ${R.alerta}.</div>`;
+        if(R.alertaDato) h += `<div class="banner" style="margin-top:6px; background:#FFEDD5; color:#9A3412;">🟠 Dato sospechoso: ${R.alertaDato}. ${MSG_DATO}</div>`;
+        if(R.alertaCambio) h += `<div class="banner" style="margin-top:6px; background:#EDE9FE; color:#5B21B6;">🟣 El proceso subió: ${R.alertaCambio}. ${MSG_CAMBIO}</div>`;
+        if(R.excl && R.excl.length) h += `<div style="font-size:12px; margin-top:4px;">Días fuera de la línea base: ${R.excl.slice().sort().map(f => `<button type="button" class="btn btn-sec btn-sm" style="width:auto; margin:2px;" data-ctrl="incl" data-l="${l.id}" data-f="${f}">${fmtFechaLegible(f)} ↩</button>`).join("")}</div>`;
+        h += `<div style="display:flex; gap:6px; flex-wrap:wrap; margin-top:6px;"><button type="button" class="btn btn-sec btn-sm" style="width:auto;" data-ctrl="base" data-l="${l.id}">📏 Recalcular límites desde una fecha</button>
+          <button type="button" class="btn btn-sec btn-sm" style="width:auto;" data-ctrl="excl" data-l="${l.id}">🚫 Sacar un día de la línea base</button></div>`;
+      });
+      return h + `</div>`;
+    }
+    document.addEventListener("click", function(e){
+      const ex = e.target.closest ? e.target.closest('[data-ctrl="excl"], [data-ctrl="incl"]') : null;
+      if(ex){
+        const lid = ex.dataset.l, c = getCtrlCfg(), l = getLotes().find(x => x.id === lid); c[lid] = c[lid] || {}; c[lid].excl = Array.isArray(c[lid].excl) ? c[lid].excl : [];
+        if(ex.dataset.ctrl === "incl"){ c[lid].excl = c[lid].excl.filter(f => f !== ex.dataset.f); saveJSON(LS_CTRL, c); showToast("El día vuelve a la línea base", "ok"); renderTablero(); return; }
+        openFormModal({ title: "🚫 Sacar un día de la línea base · " + (l ? l.nombre : ""), saveLabel: "Sacar del cálculo",
+          fields: [{ key: "f", label: "Día (se sigue dibujando, marcado, pero no entra a los límites)", type: "date" }, { key: "por", label: "Por qué (queda como evento)", type: "text" }],
+          values: { f: todayISO(), por: "" },
+          onSave: function(out){
+            if(!out.f){ showToast("Escoge el día", "err"); return false; }
+            if(c[lid].excl.indexOf(out.f) < 0) c[lid].excl.push(out.f); saveJSON(LS_CTRL, c);
+            const a = getEventos(); a.push({ id: uid(), fecha: out.f, tipo: "metodo", loteId: lid, nota: "Día excluido de la línea base de la gráfica de control" + (out.por ? ": " + out.por.trim() : ""), creado: new Date().toISOString() }); setEventos(a);
+            showToast("Límites recalculados sin ese día", "ok"); renderTablero();
+          } });
+        return;
+      }
+      const el = e.target.closest ? e.target.closest('[data-ctrl="base"]') : null; if(!el) return;
+      const lid = el.dataset.l, c = getCtrlCfg(), l = getLotes().find(x => x.id === lid);
+      openFormModal({ title: "📏 Nueva línea base · " + (l ? l.nombre : ""), saveLabel: "💾 Recalcular",
+        fields: [{ key: "desde", label: "Calcular los límites con los 30 días que empiezan en", type: "date" }],
+        values: { desde: (c[lid] && c[lid].desde) || todayISO() },
+        onSave: function(out){
+          if(!out.desde){ showToast("Escoge la fecha", "err"); return false; }
+          c[lid] = { desde: out.desde }; saveJSON(LS_CTRL, c);
+          const a = getEventos(); a.push({ id: uid(), fecha: out.desde, tipo: "metodo", loteId: lid, nota: "Nueva línea base de la gráfica de control de postura", creado: new Date().toISOString() }); setEventos(a);
+          showToast("Límites recalculados (queda anotado como evento)", "ok"); renderTablero();
+        } });
+    });
+    // Alertas de caída para el Tablero y los reportes
+    function alertasControl(){ return getLotes().filter(l => l.inicioPostura).map(controlLote).filter(R => R.alerta); }
+    const MSG_DATO = "Casi siempre es un error de registro: revise ese día en el historial (lote equivocado, registro duplicado, fecha mal puesta).";
+    const MSG_CAMBIO = "No es un error de registro: el proceso se movió hacia arriba. Puede ser que el lote llegó al pico, que la línea base se tomó durante el arranque, o que algo mejoró. Averigüe cuál y déjelo como evento.";
+    function alertasControlAltas(){ return getLotes().filter(l => l.inicioPostura).map(controlLote).filter(R => R.alertaDato || R.alertaCambio); }
+    // Al estrenar SEM_ESTABLE: si la línea base de un lote incluía el arranque y ya tenía límites, se deja un evento de método
+    (function(){
+      try{
+        if(localStorage.getItem("avicola_base26_v1")) return;
+        const cfgC = getCtrlCfg(), a = getEventos(), cambiados = [];
+        getLotes().filter(l => l.inicioPostura).forEach(l => {
+          if((cfgC[l.id] || {}).desde) return; // el ajuste manual manda: no cambia nada
+          const ant = controlLoteCalc(l, { sinF26: true }), nue = controlLoteCalc(l);
+          if(ant.cl == null || ant.desde === nue.desde) return;
+          cambiados.push(l.id);
+          a.push({ id: uid(), fecha: todayISO(), tipo: "metodo", loteId: l.id, creado: new Date().toISOString(), sistema: true,
+            nota: `La línea base se recalculó desde el fin del arranque (semana ${SEM_ESTABLE}: desde el ${fmtFechaLegible(nue.desde)}; antes desde el ${fmtFechaLegible(ant.desde)}). Los límites anteriores (LC ${fmtN(ant.cl)} %, ${fmtN(ant.lcl)}–${fmtN(ant.ucl)} %) no son comparables con los nuevos.` });
+        });
+        if(cambiados.length) setEventos(a);
+        localStorage.setItem("avicola_base26_v1", "1");
+      }catch(e){}
+    })();
+
+    // ---------- RF-01 · Registros que parecen señuelos guardados como descarte ----------
+    function candidatosSenuelo(){
+      return getRegistros().filter(r => (r.descarte || 0) > 0 && !r.destinos && !r.revisadoDestino && /se[ñn]uel|sue[ñn]u/i.test(r.observaciones || "")).sort((a, b) => a.fecha.localeCompare(b.fecha));
+    }
+    function renderRevisionDestinos(){
+      const c = candidatosSenuelo(); if(!c.length) return "";
+      return `<div class="card" style="border:2px solid #F59E0B;"><h2><span class="dot"></span>🪺 Revisar: ¿señuelos guardados como descarte?</h2>
+        <p style="font-size:12px; color:var(--texto-suave); margin-bottom:8px;">Estos registros mencionan señuelos pero todo está en descarte. Toca <b>Corregir</b> y pasa los señuelos a «Otros destinos»; deja en descarte solo lo que de verdad se descartó.</p>
+        ${c.map(r => `<div class="item-row"><b>${fmtFechaLegible(r.fecha)} · ${esc(nombreLote(r.loteId) || "—")} · descarte ${r.descarte}</b>
+          <div style="font-size:12px; color:var(--texto-suave);">${esc(r.observaciones || "")}</div>
+          <div class="item-actions"><button type="button" class="btn btn-primary btn-sm" style="flex:2;" onclick="abrirEditarRecoleccion('${r.id}')">✏️ Corregir</button>
+          <button type="button" class="btn btn-sec btn-sm" data-revdst="${r.id}">Está bien así</button></div></div>`).join("")}</div>`;
+    }
+    document.addEventListener("click", function(e){
+      const el = e.target.closest ? e.target.closest("[data-revdst]") : null; if(!el) return;
+      const regs = getRegistros(), r = regs.find(x => x.id === el.dataset.revdst); if(!r) return;
+      r.revisadoDestino = true; setRegistros(regs); renderTablero();
+    });
+
+    // =====================================================================
+    // RF-07 + RF-06 · RUTINA DEL OPERARIO: una tarea por pantalla, en el orden del recorrido, cronometrada.
+    // Claves: avicola_op_cfg (tareas y orden, editable por Producción), avicola_op_dias (jornadas), avicola_op_modo (abrir directo)
+    // Notas de voz: IndexedDB "cordiapp_audio" (no van en el respaldo .json)
+    // =====================================================================
+    const LS_OPCFG = "avicola_op_cfg", LS_OPDIA = "avicola_op_dias", LS_OPMODO = "avicola_op_modo";
+    // bloque: "ini" (al llegar), "gal" (se repite en cada galpón), "fin" (al cerrar). tipo: normal | decision | llenar | dosis | medir2 | mallas | aves | huevos
+    // freq: diaria | semanal | mensual | auto-pesaje | auto-vacuna | auto-rociada
+    const OP_BASE = [
+      { id: "calzado", bloque: "ini", ic: "👢", nombre: "Cambio de calzado y pediluvio", voz: "Cámbiese las botas y pase por el pediluvio.", tipo: "normal", freq: "diaria", bio: true },
+      { id: "ropa", bloque: "ini", ic: "👕", nombre: "Ropa de trabajo limpia", voz: "Póngase la ropa de trabajo de la finca.", tipo: "normal", freq: "diaria", bio: true },
+      { id: "manos", bloque: "ini", ic: "🧼", nombre: "Lavado de manos", voz: "Lávese las manos con jabón.", tipo: "normal", freq: "diaria", bio: true },
+      { id: "cloro1", bloque: "gal", ic: "💧", nombre: "Medir el cloro en el último bebedero y mirar el tanque", voz: "Mida el cloro en el último bebedero y mire cuánta agua tiene el tanque.", tipo: "decision", freq: "diaria", bio: true },
+      { id: "llenar", bloque: "gal", ic: "🚰", nombre: "Abrir la llave para llenar el tanque", voz: "El tanque está bajo. Abra la llave para que se llene y toque terminé. No espere: siga con lo demás. El cloro se echa al final, cuando el tanque ya esté lleno.", tipo: "llenar", freq: "diaria" },
+      { id: "dosis", bloque: "gal", ic: "⚗️", nombre: "Pesar el cloro, echarlo y revolver", voz: "Pese {dosis} de cloro, échelo al tanque y revuelva. Desde ahora cuentan {espera}.", tipo: "dosis", freq: "diaria", bio: true },
+      { id: "bebrecoger", bloque: "gal", ic: "🥤", nombre: "Recoger los bebederos para lavar", voz: "Recoja los bebederos para lavarlos en la casa.", tipo: "normal", freq: "diaria" },
+      { id: "cama", bloque: "gal", ic: "🍂", nombre: "Revolver la cama", voz: "Revuelva la cama del galpón para que se airee.", tipo: "normal", freq: "diaria", std: 11, bio: true },
+      { id: "mallas", bloque: "gal", ic: "🔲", nombre: "Revisar las mallas", voz: "Revise las mallas del galpón y del potrero. Busque huecos o partes sueltas.", tipo: "mallas", freq: "diaria", bio: true },
+      { id: "huevos", bloque: "gal", ic: "🥚", nombre: "Recoger los huevos", voz: "Recoja los huevos de los nidos. Cuente los sucios.", tipo: "huevos", freq: "diaria" },
+      { id: "aves", bloque: "gal", ic: "🐔", nombre: "Revisar las aves, el agua y la comida", voz: "Mire que las gallinas estén bien, con agua y comida, y que no haya animales ajenos.", tipo: "aves", freq: "diaria", bio: true },
+      { id: "cloro2", bloque: "gal", ic: "🧪", nombre: "Segunda medición del cloro", voz: "Ya pasaron {espera}. Mida otra vez el cloro.", tipo: "medir2", freq: "diaria", bio: true },
+      { id: "beblavar", bloque: "fin", ic: "🧽", nombre: "Lavar, desinfectar y poner los bebederos", voz: "Lave y desinfecte los bebederos y vuelva a ponerlos.", tipo: "normal", freq: "diaria", std: 12, bio: true },
+      { id: "clasificar", bloque: "fin", ic: "🗂️", nombre: "Clasificar los huevos", voz: "Clasifique los huevos. Guárdelos limpios y secos, lejos del alimento.", tipo: "normal", freq: "diaria", std: 24, bio: true },
+      { id: "armar", bloque: "fin", ic: "📦", nombre: "Armar las cubetas", voz: "Arme las cubetas. Lo más viejo sale primero.", tipo: "normal", freq: "diaria", std: 24 },
+      { id: "bandejas", bloque: "fin", ic: "🧺", nombre: "Lavar bandejas y canastillas", voz: "Deje limpias las bandejas y canastillas.", tipo: "normal", freq: "diaria", bio: true },
+      { id: "rotacion", bloque: "fin", ic: "🔄", nombre: "Rotación de potreros", voz: "Hoy es lunes: toca la rotación de potreros.", tipo: "normal", freq: "lunes", std: 20 },
+      { id: "canastillas", bloque: "fin", ic: "🧰", nombre: "Lavar canastillas y herramientas", voz: "Lave las canastillas y las herramientas.", tipo: "normal", freq: "lunes", std: 25, bio: true },
+      { id: "percheros", bloque: "fin", ic: "🪜", nombre: "Limpiar los percheros", voz: "Hoy toca limpiar los percheros.", tipo: "normal", freq: "martes-impar", std: 15, bio: true },
+      { id: "bultos", bloque: "fin", ic: "🌾", nombre: "Subir bultos de alimento", voz: "Si hace falta alimento, suba los bultos. Si hoy no toca, toque no tocó.", tipo: "normal", freq: "martes", std: 50, cuandoToque: true },
+      { id: "nidos", bloque: "fin", ic: "🪺", nombre: "Desinfectar los nidos", voz: "Hoy es jueves: toca desinfectar los nidos.", tipo: "normal", freq: "jueves", std: 20, bio: true },
+      { id: "comederos", bloque: "fin", ic: "🥣", nombre: "Lavar y desinfectar los comederos", voz: "Hoy es sábado: toca lavar y desinfectar los comederos.", tipo: "normal", freq: "sabado", std: 30, bio: true },
+      { id: "tanquecal", bloque: "fin", ic: "🛢️", nombre: "Lavar y desinfectar tanque y tubería", voz: "Ya terminaron los {diasCalcio} de calcio. Lave y desinfecte el tanque y la tubería del galpón que recibió calcio.", tipo: "normal", freq: "postcalcio", std: 90, bio: true },
+      { id: "pesaje", bloque: "fin", ic: "⚖️", nombre: "Pesar las gallinas", voz: "Hoy toca pesar las gallinas.", tipo: "normal", freq: "auto-pesaje" },
+      { id: "vacuna", bloque: "fin", ic: "💉", nombre: "Vacunar", voz: "Hoy toca vacunar.", tipo: "normal", freq: "auto-vacuna", bio: true },
+      { id: "rociada", bloque: "fin", ic: "🌿", nombre: "Rociar o abonar el potrero", voz: "Hoy toca rociar o abonar.", tipo: "normal", freq: "auto-rociada" }
+    ];
+    const OP_NOHECHA = [["no_hay", "📦❌", "No había con qué"], ["danado", "🔧", "Algo dañado"], ["clima", "🌧️", "Por el clima"], ["tiempo", "⏰", "No alcanzó el tiempo"]];
+    // Frases viejas con números escritos a mano: se reemplazan por las que arman los números desde la configuración
+    const VOZ_VIEJA = /dos gramos|treinta minutos|cinco días de calcio/i;
+    function getOpCfg(){
+      const c = loadJSON(LS_OPCFG, null) || {};
+      const guard = Array.isArray(c.tareas) ? c.tareas : [];
+      const tareas = guard.filter(t => OP_BASE.some(b => b.id === t.id)).map(t => { const b = OP_BASE.find(x => x.id === t.id), o = Object.assign({}, b, t); if(!t.voz || VOZ_VIEJA.test(t.voz)) o.voz = b.voz; return o; });
+      OP_BASE.forEach(b => { if(!tareas.some(t => t.id === b.id)) tareas.push(Object.assign({ activa: true }, b)); });
+      tareas.forEach(t => { if(t.activa == null) t.activa = true; });
+      const esp = parseInt(c.esperaMin, 10);
+      return { tareas, operario: c.operario || "Operario", dosisG: c.dosisG || 2, esperaMin: esp > 0 ? esp : 30, galMap: c.galMap && typeof c.galMap === "object" ? c.galMap : {} };
+    }
+    function setOpCfg(c){ saveJSON(LS_OPCFG, { tareas: c.tareas.map(t => { const b = OP_BASE.find(x => x.id === t.id) || {}; return { id: t.id, activa: t.activa, nombre: t.nombre, ic: t.ic, voz: t.voz !== b.voz ? t.voz : undefined, std: t.std, freq: t.freq }; }), operario: c.operario, dosisG: c.dosisG, esperaMin: c.esperaMin, galMap: c.galMap }); }
+    // Números en palabras para la voz (0 a 999, con un decimal)
+    function numPalabras(n){
+      const U = ["cero", "uno", "dos", "tres", "cuatro", "cinco", "seis", "siete", "ocho", "nueve", "diez", "once", "doce", "trece", "catorce", "quince", "dieciséis", "diecisiete", "dieciocho", "diecinueve", "veinte", "veintiuno", "veintidós", "veintitrés", "veinticuatro", "veinticinco", "veintiséis", "veintisiete", "veintiocho", "veintinueve"];
+      const D = ["", "", "", "treinta", "cuarenta", "cincuenta", "sesenta", "setenta", "ochenta", "noventa"], C = ["", "ciento", "doscientos", "trescientos", "cuatrocientos", "quinientos", "seiscientos", "setecientos", "ochocientos", "novecientos"];
+      const ent = x => { x = Math.floor(x); if(x < 30) return U[x]; if(x < 100) return D[Math.floor(x / 10)] + (x % 10 ? " y " + U[x % 10] : ""); if(x === 100) return "cien"; return C[Math.floor(x / 100)] + (x % 100 ? " " + ent(x % 100) : ""); };
+      const r = Math.round(n * 10) / 10, e = Math.floor(r), dec = Math.round((r - e) * 10);
+      return ent(e) + (dec ? " coma " + U[dec] : "");
+    }
+    function gramosPal(n){ const t = numPalabras(n); return (n === 1 ? "un" : t.replace(/uno$/, "un")) + (n === 1 ? " gramo" : " gramos"); }
+    function vozTarea(x){
+      const cfg = getOpCfg(), dias = (calcioCiclo(todayISO()) || {}).dias || 5;
+      return String(x.t.voz || x.t.nombre).replace(/\{dosis\}/g, gramosPal(cfg.dosisG)).replace(/\{espera\}/g, numPalabras(cfg.esperaMin) + " minutos").replace(/\{diasCalcio\}/g, numPalabras(dias) + " días");
+    }
+    function getOpDias(){ const o = loadJSON(LS_OPDIA, {}); return o && typeof o === "object" && !Array.isArray(o) ? o : {}; }
+    function setOpDias(o){ saveJSON(LS_OPDIA, o); }
+    function opDia(f){ const D = getOpDias(); return D[f] || { fecha: f, t: {}, cloro: {}, timer: {} }; }
+    function guardarOpDia(d){ const D = getOpDias(); D[d.fecha] = d; setOpDias(D); }
+    // RF-09: cada galpón de la rutina queda amarrado al identificador del galpón de la app (no al nombre).
+    // La primera vez se propone por nombre y se guarda; después renombrar no cambia nada.
+    function opGalpones(){
+      const gs = getGalpones(), hoy = todayISO(), cfg = getOpCfg(); let cambio = false;
+      const out = FS_GAL.map(g => {
+        let appId = cfg.galMap[g.id];
+        if((!appId || !gs.some(x => x.id === appId)) && !cfg.galMap["_manual"]){
+          const ag = gs.find(x => x.nombre.toLowerCase().indexOf(g.nombre.toLowerCase().replace("la ", "")) >= 0);
+          if(ag && !Object.keys(cfg.galMap).some(k => k !== g.id && cfg.galMap[k] === ag.id)){ appId = ag.id; cfg.galMap[g.id] = ag.id; cambio = true; } else appId = null;
+        } else if(appId && !gs.some(x => x.id === appId)) appId = null;
+        const ag = appId ? gs.find(x => x.id === appId) : null;
+        const eds = ag ? getLotes().filter(l => l.galponId === ag.id).map(l => edadLoteSem(l, hoy)).filter(x => x != null) : [];
+        return { id: g.id, nombre: g.nombre, appId, appNombre: ag ? ag.nombre : null, edad: eds.length ? Math.min.apply(null, eds) : null };
+      });
+      if(cambio) setOpCfg(cfg);
+      return out.sort((a, b) => (a.edad == null ? 1e9 : a.edad) - (b.edad == null ? 1e9 : b.edad)); // primero el de las gallinas más jóvenes
+    }
+    // Si algún galpón no se puede resolver o no tiene lote con edad, la rutina no adivina el orden
+    function problemaGalpones(){
+      const P = [];
+      opGalpones().forEach(g => {
+        if(!g.appId) P.push(`${g.nombre}: no está vinculado a ningún galpón de Pastoreo.`);
+        else if(g.edad == null) P.push(`${g.nombre} (${g.appNombre}): no tiene un lote con fecha de llegada y edad, así que no se sabe si va primero.`);
+      });
+      return P;
+    }
+    function ultimaVezOp(tid, gal, antesDe){
+      const D = getOpDias(), k = tid + "@" + (gal || "");
+      return Object.keys(D).filter(f => f < antesDe && D[f].t && D[f].t[k] && D[f].t[k].fin).sort().pop() || null;
+    }
+    // RF-06 · Las tareas exactas de un día (no diarias incluidas solo cuando les toca)
+    function tareasDelDia(f){
+      const cfg = getOpCfg(), d = opDia(f), out = [];
+      const dow = new Date(f + "T12:00:00").getDay(), sem = semanaISO(f);
+      const toca = (t, gal) => {
+        if(!t.activa) return false;
+        if(t.freq === "diaria") return true;
+        if(t.freq === "lunes") return dow === 1;
+        if(t.freq === "martes") return dow === 2;
+        if(t.freq === "martes-impar") return dow === 2 && sem % 2 === 1;
+        if(t.freq === "jueves") return dow === 4;
+        if(t.freq === "sabado") return dow === 6;
+        if(t.freq === "postcalcio") return !!calcioPendiente(f);
+        if(t.freq === "semanal"){ const u = ultimaVezOp(t.id, gal, f); return !u || diasEntre(u, f) >= 7; }
+        if(t.freq === "mensual"){
+          let u = ultimaVezOp(t.id, gal, f);
+          if(t.id === "tanquelav"){ const l = getFS().registros.filter(r => r.galpon === gal && r.tipo === "lavado" && r.fecha < f).map(r => r.fecha).sort().pop(); if(l && (!u || l > u)) u = l; }
+          return !u || addMeses(u, 1) <= f;
+        }
+        return false;
+      };
+      const auto = [];
+      const prg = programadas();
+      cfg.tareas.filter(t => t.activa && t.freq && t.freq.indexOf("auto-") === 0).forEach(t => {
+        const kind = t.freq === "auto-pesaje" ? "pes" : t.freq === "auto-vacuna" ? "vac" : "mant";
+        prg.filter(x => x.kind === kind && diasEntre(f, x.fSig) <= 0).forEach(x => auto.push({ t, gal: "", key: t.id + "@" + x.id, extra: x.cab + (x.kind === "mant" ? " · " + x.titulo : "") }));
+      });
+      cfg.tareas.filter(t => t.bloque === "ini" && toca(t, "")).forEach(t => out.push({ t, gal: "", key: t.id + "@" }));
+      opGalpones().forEach((g, gi) => {
+        const dec = d.cloro[g.id], diferidas = [];
+        cfg.tareas.filter(t => t.bloque === "gal").forEach(t => {
+          if(t.tipo === "llenar" && !(dec && dec.tanqueBajo)) return;
+          if((t.tipo === "dosis" || t.tipo === "medir2") && !(dec && dec.clorar)) return;
+          const it = { t, gal: g.id, galNom: g.nombre, galEdad: g.edad, galPrimero: gi === 0, key: t.id + "@" + g.id };
+          // Si hubo que rellenar, la dosis espera a que el tanque se llene: va al final del recorrido del galpón
+          if((t.tipo === "dosis" || t.tipo === "medir2") && dec && dec.tanqueBajo){ if(t.activa) diferidas.push(it); return; }
+          if(t.tipo === "llenar" || t.tipo === "dosis" || t.tipo === "medir2"){ if(t.activa) out.push(it); return; }
+          if(toca(t, g.id)) out.push(it);
+        });
+        diferidas.forEach(it => out.push(it));
+      });
+      cfg.tareas.filter(t => t.bloque === "fin" && t.freq.indexOf("auto-") !== 0 && toca(t, "")).forEach(t => out.push({ t, gal: "", key: t.id + "@" }));
+      auto.forEach(a => out.push(a));
+      // La rutina diaria completa va primero; las tareas no diarias de hoy, al terminarla
+      out.forEach(x => x.extra2 = !!(x.t.freq && x.t.freq !== "diaria"));
+      return out.filter(x => !x.extra2).concat(out.filter(x => x.extra2));
+    }
+    function semanaISO(f){ const d = new Date(f + "T12:00:00"); const t = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate())); const n = t.getUTCDay() || 7; t.setUTCDate(t.getUTCDate() + 4 - n); const y = new Date(Date.UTC(t.getUTCFullYear(), 0, 1)); return Math.ceil(((t - y) / 86400000 + 1) / 7); }
+    // El lavado del tanque va el primer día de finca después de los 5 días de calcio (hasta 10 días después, si no se ha hecho)
+    function calcioCiclo(f){
+      const ciclos = getSuplementos().filter(x => /calcio/i.test(x.nombre || "") && x.fechaAplicacion).map(x => { const dias = Math.max(1, parseInt(x.duracionDias, 10) || 5); return { fin: addDias(x.fechaAplicacion, dias - 1), dias }; }).sort((a, b) => a.fin.localeCompare(b.fin));
+      return ciclos.filter(c => c.fin < f && f <= addDias(c.fin, 10)).pop() || null;
+    }
+    function calcioPendiente(f){
+      const c = calcioCiclo(f); if(!c) return null; const fin = c.fin;
+      const D = getOpDias(); const hecho = Object.keys(D).some(k => k > fin && k < f && D[k].t && D[k].t["tanquecal@"] && D[k].t["tanquecal@"].fin);
+      return hecho ? null : fin;
+    }
+    function timerListo(d, gal){ const e = d.timer[gal]; return !e || Date.now() >= e; }
+    function siguienteTarea(f){
+      const d = opDia(f), L = tareasDelDia(f);
+      const enCurso = L.find(x => d.t[x.key] && d.t[x.key].ini && !d.t[x.key].fin && !d.t[x.key].nohecha && !d.t[x.key].na);
+      if(enCurso) return enCurso;
+      return L.find(x => !(d.t[x.key] && (d.t[x.key].fin || d.t[x.key].nohecha || d.t[x.key].na)) && !(x.t.tipo === "medir2" && !timerListo(d, x.gal))) || null;
+    }
+    function cumplimientoDia(f){
+      const d = opDia(f), L = tareasDelDia(f).filter(x => !(d.t[x.key] && d.t[x.key].na));
+      const hechas = L.filter(x => d.t[x.key] && d.t[x.key].fin).length, cerradas = L.filter(x => d.t[x.key] && (d.t[x.key].fin || d.t[x.key].nohecha)).length;
+      return { total: L.length, hechas, cerradas, pct: L.length ? hechas / L.length * 100 : null };
+    }
+    // Indicador nuevo: cumplimiento de la rutina completa (30 días con jornada iniciada)
+    function cumplimientoRutina30(hoy){
+      const D = getOpDias(); let h = 0, t = 0, dias = 0;
+      Object.keys(D).filter(f => f >= addDias(hoy, -29) && f <= hoy && Object.keys(D[f].t || {}).length).forEach(f => { const c = cumplimientoDia(f); h += c.hechas; t += c.total; dias++; });
+      return t ? { pct: h / t * 100, hechas: h, total: t, dias } : null;
+    }
+
+    // ---------- Voz ----------
+    function hablar(txt){
+      try{
+        if(!window.speechSynthesis) return;
+        speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(txt); u.lang = "es-CO"; u.rate = 0.9;
+        const v = speechSynthesis.getVoices().find(x => /^es/i.test(x.lang)); if(v) u.voice = v;
+        speechSynthesis.speak(u);
+      }catch(e){}
+    }
+    // ---------- Notas de voz (IndexedDB) ----------
+    function idb(){ return new Promise((ok, mal) => { const r = indexedDB.open("cordiapp_audio", 1); r.onupgradeneeded = () => r.result.createObjectStore("notas", { keyPath: "id" }); r.onsuccess = () => ok(r.result); r.onerror = () => mal(r.error); }); }
+    async function guardarNota(n){ const db = await idb(); return new Promise((ok, mal) => { const tx = db.transaction("notas", "readwrite"); tx.objectStore("notas").put(n); tx.oncomplete = ok; tx.onerror = () => mal(tx.error); }); }
+    async function listarNotas(){ const db = await idb(); return new Promise((ok, mal) => { const q = db.transaction("notas").objectStore("notas").getAll(); q.onsuccess = () => ok(q.result || []); q.onerror = () => mal(q.error); }); }
+    let grab = null;
+    async function alternarGrabacion(contexto){
+      if(grab){ try{ grab.rec.stop(); }catch(e){} return; }
+      if(!navigator.mediaDevices || !window.MediaRecorder){ showToast("Este teléfono no permite grabar desde la app", "err"); return; }
+      try{
+        const st = await navigator.mediaDevices.getUserMedia({ audio: true });
+        const rec = new MediaRecorder(st), partes = [];
+        rec.ondataavailable = e => { if(e.data && e.data.size) partes.push(e.data); };
+        rec.onstop = async () => {
+          st.getTracks().forEach(t => t.stop());
+          const blob = new Blob(partes, { type: rec.mimeType || "audio/mp4" });
+          await guardarNota({ id: uid(), fecha: todayISO(), ts: new Date().toISOString(), tarea: contexto || "", blob, revisada: false });
+          grab = null; showToast("🎙 Nota guardada", "ok"); renderOperario();
+        };
+        rec.start(); grab = { rec, ini: Date.now() }; renderOperario();
+      }catch(e){ grab = null; showToast("No se pudo usar el micrófono", "err"); }
+    }
+
+    // ---------- Pantalla del operario ----------
+    let opTick = null, opProd = false, opNohecha = false, opVals = {}, opRec = false, opRev = null, opEdit = false;
+    // Pasos ya cerrados, en el orden en que se cerraron (para revisarlos con ↩ Anterior)
+    function cerradosOrden(f){
+      const d = opDia(f);
+      return tareasDelDia(f).filter(x => cerradaOp(d.t[x.key])).sort((a, b) => (d.t[a.key].fin || d.t[a.key].cuando || 0) - (d.t[b.key].fin || d.t[b.key].cuando || 0));
+    }
+    function hm2(ms){ const x = new Date(ms); return String(x.getHours()).padStart(2, "0") + ":" + String(x.getMinutes()).padStart(2, "0"); }
+    function resumenValores(x, r){
+      const v = r.v || {}, L = [];
+      if(x.t.tipo === "decision"){ L.push(`💧 ${v.ppm} ppm`); L.push(v.tanque === "bajo" ? "🛢️ menos de la mitad" : "🛢️ más de la mitad"); }
+      if(x.t.tipo === "medir2") L.push(`💧 ${v.ppm} ppm`);
+      if(x.t.tipo === "huevos") L.push(`💩 ${v.sucios || 0} sucios`);
+      if(x.t.tipo === "aves") L.push(`⚰️ ${v.muertas || 0} muertas`);
+      if(x.t.tipo === "mallas") L.push(v.malla === "nov" ? `🕳️ Hueco · ${(v.mallaQue || "").toLowerCase()}` : "✅ Mallas bien");
+      return L;
+    }
+    function renderRevision(root, f, h){
+      const d = opDia(f), L = cerradosOrden(f); if(!L.length){ opRev = null; renderOperario(); return; }
+      if(opRev >= L.length) opRev = L.length - 1; if(opRev < 0) opRev = 0;
+      const x = L[opRev], r = d.t[x.key], v = opVals;
+      let c = `<div class="op-card" style="border:3px solid #A78BFA;"><div class="op-lugar" style="color:#6D28D9;">👀 Revisando · paso ${opRev + 1} de ${L.length} hechos</div>
+        ${x.galNom ? `<div class="op-lugar">🏠 ${esc(x.galNom)}${x.galEdad != null ? " · " + Math.round(x.galEdad) + " semanas" : ""}</div>` : ""}<div class="op-ic" style="font-size:64px;">${x.t.ic}</div><div class="op-nm">${esc(x.t.nombre)}</div>`;
+      if(!opEdit){
+        c += `<div class="op-sub">${r.na ? "🚫 Hoy no tocó" : r.nohecha ? "⏭ No se pudo: " + ((OP_NOHECHA.find(m => m[0] === r.nohecha) || [])[2] || "") : `✅ ${hm2(r.ini)} a ${hm2(r.fin)} · ${Math.max(1, Math.round((r.dur || 0) / 60))} min`}</div>
+          ${resumenValores(x, r).map(t => `<div style="font-size:20px; font-weight:800;">${t}</div>`).join("")}
+          ${r.obs ? `<div class="op-sub">📝 ${esc(r.obs)}</div>` : ""}
+          ${x.t.id === "clasificar" || x.t.id === "armar" ? `<button type="button" class="op-btn azul" data-op="regprod" data-modo="rutinarev" data-v="${x.t.id === "armar" ? "sub-armado" : "sub-recoleccion"}" style="font-size:17px; min-height:58px;">📋 Ver o corregir ${x.t.id === "armar" ? "el armado" : "la recolección"}</button>` : ""}
+          <button type="button" class="op-btn gris" data-op="rev-edit" style="margin-top:auto;">✏️ Corregir</button>`;
+      } else {
+        if(x.t.tipo === "decision") c += `<div class="op-lbl">💧 Cloro (ppm)</div>${stepper("ppm", v.ppm, 1)}<div class="op-grid2"><button type="button" class="op-btn ${v.tanque === "alto" ? "azul" : "gris"}" data-op="tanque" data-v="alto">⬆️ Más de la mitad</button><button type="button" class="op-btn ${v.tanque === "bajo" ? "azul" : "gris"}" data-op="tanque" data-v="bajo">⬇️ Menos de la mitad</button></div>`;
+        if(x.t.tipo === "medir2") c += `<div class="op-lbl">💧 Cloro (ppm)</div>${stepper("ppm", v.ppm, 1)}`;
+        if(x.t.tipo === "huevos") c += `<div class="op-lbl">💩 Huevos sucios</div>${stepper("sucios", v.sucios || 0, 1)}`;
+        if(x.t.tipo === "aves") c += `<div class="op-lbl">⚰️ Gallinas muertas</div>${stepper("muertas", v.muertas || 0, 1)}`;
+        if(x.t.tipo === "mallas" && v.malla === "nov") c += `<div class="op-lbl">🔧 ¿Qué hizo?</div><div class="op-grid">${[["Arreglo realizado", "✅ Lo arreglé"], ["Arreglo temporal", "🪵 Arreglo temporal"], ["Requiere arreglo", "⏳ Queda para después"]].map(o => `<button type="button" class="op-btn ${v.mallaQue === o[0] ? "azul" : "gris"}" data-op="mque" data-v="${o[0]}" style="font-size:15px; min-height:56px;">${o[1]}</button>`).join("")}</div>`;
+        if(x.t.id === "clasificar" || x.t.id === "armar") c += `<button type="button" class="op-btn azul" data-op="regprod" data-modo="rutinarev" data-v="${x.t.id === "armar" ? "sub-armado" : "sub-recoleccion"}" style="font-size:17px; min-height:58px;">📋 Ver o corregir ${x.t.id === "armar" ? "el armado" : "la recolección"}</button>`;
+        c += `<button type="button" class="op-mini" data-op="escribir">📝 ${r.obs ? "Cambiar la nota" : "Escribir una nota"}</button>
+          <button type="button" class="op-btn verde" data-op="rev-save" style="margin-top:auto;">💾 Guardar corrección</button><button type="button" class="op-mini" data-op="rev-cancel">Cancelar</button>`;
+      }
+      if(!opEdit) c += `<div class="op-pie"><button type="button" class="op-mini" data-op="rev-prev" ${opRev === 0 ? "disabled style='opacity:.4'" : ""}>‹ Anterior</button><button type="button" class="op-mini" data-op="rev-next">${opRev === L.length - 1 ? "Ir a la tarea de ahora ›" : "Siguiente ›"}</button></div>
+        <button type="button" class="op-btn verde" data-op="rev-x" style="min-height:58px; font-size:18px;">▶ Volver a la tarea de ahora</button>`;
+      root.innerHTML = h + c + `</div>`;
+    }
+    // Guarda la corrección de un paso ya hecho, sin borrar sus horas ni lo que generó
+    function guardarCorreccion(f){
+      const d = opDia(f), x = cerradosOrden(f)[opRev]; if(!x) return;
+      const r = d.t[x.key], v = Object.assign({}, opVals); delete v.__k;
+      if(x.t.tipo === "decision"){
+        const ppm = v.ppm, bajo = v.tanque === "bajo", clorar = ppm < 2 || bajo, antes = d.cloro[x.gal] || {};
+        if(antes.clorar != null && antes.clorar !== clorar && Object.keys(d.t).some(k => (k === "dosis@" + x.gal || k === "llenar@" + x.gal) && cerradaOp(d.t[k]))){
+          showToast("Con ese dato cambia la decisión de clorar, pero ya se hizo la dosis: se guarda el dato y queda la nota", "err");
+          r.obs = ((r.obs ? r.obs + " · " : "") + "Corregido después de la dosis").trim();
+          const D = getFS(), reg = fsDelDia(x.gal, f, D.registros); if(reg){ reg.ppmAntes = ppm; reg.obs = ((reg.obs ? reg.obs + " · " : "") + "ppm corregido después de clorar").trim(); reg.actualizado = new Date().toISOString(); setFS(D); }
+        } else {
+          d.cloro[x.gal] = { ppm, tanqueBajo: bajo, clorar };
+          const D = getFS(), reg = fsDelDia(x.gal, f, D.registros), cfg = getOpCfg();
+          if(reg){
+            Object.assign(reg, { ppmAntes: ppm, clorado: clorar ? "si" : "no", motivo: clorar ? "" : (ppm <= 4 ? "ppm en rango" : "otro (ver observaciones)"),
+              producto: clorar ? (reg.producto || D.ultimo.producto || "Cloro") : "", dosis: clorar ? (reg.dosis || cfg.dosisG) : null, volumen: clorar ? fsVol(x.gal) : "" });
+            if(!clorar && ppm > 4) reg.obs = "ppm sobre 4: no se clora (registro desde la rutina del operario)";
+            if(!clorar){ reg.ppm30 = null; reg.ppmCorr = null; }
+            reg.estado = fsEstadoDe(reg); reg.actualizado = new Date().toISOString(); setFS(D);
+          }
+        }
+      }
+      if(x.t.tipo === "medir2"){ const D = getFS(), reg = fsDelDia(x.gal, f, D.registros); if(reg){ reg.ppm30 = v.ppm; reg.estado = fsEstadoDe(reg); reg.actualizado = new Date().toISOString(); setFS(D); } }
+      if(x.t.tipo === "huevos" && d.recs){ const rc = d.recs.find(y => y.tarea === x.key); if(rc) rc.sucios = v.sucios || 0; }
+      if(x.t.tipo === "mallas" && r.creados && v.malla === "nov"){ const arr = getMallas(); arr.forEach(m => { if(r.creados.indexOf(m.id) >= 0 && m.potreroId === v.mallaDonde) m.estado = v.mallaQue; }); setMallas(arr); }
+      r.v = v; r.corregido = Date.now(); guardarOpDia(d); opEdit = false; opVals = {}; showToast("✅ Corrección guardada", "ok"); renderOperario();
+    }
+    function cerradaOp(r){ return r && (r.fin || r.nohecha || r.na); }
+    function hayAnterior(d){ return Object.keys(d.t).some(k => cerradaOp(d.t[k])); }
+    // ↩ Anterior: reabre la última tarea cerrada y deshace lo que esa tarea escribió
+    function deshacerUltima(d){
+      Object.keys(d.t).forEach(k => { const r = d.t[k]; if(r.ini && !cerradaOp(r)) delete d.t[k]; });
+      const k = Object.keys(d.t).filter(k => cerradaOp(d.t[k])).sort((a, b) => (d.t[b].fin || d.t[b].cuando || 0) - (d.t[a].fin || d.t[a].cuando || 0))[0];
+      if(!k) return;
+      const r = d.t[k], id = k.split("@")[0], gal = k.split("@")[1] || "", t = getOpCfg().tareas.find(x => x.id === id) || {};
+      if(r.creados && r.creados.length){ const ids = r.creados; setMallas(getMallas().filter(m => ids.indexOf(m.id) < 0)); }
+      if(t.tipo === "dosis"){ delete d.timer[gal]; if(d.avisado) delete d.avisado[gal]; }
+      if(t.tipo === "decision") delete d.cloro[gal];
+      if(t.tipo === "medir2"){ const D = getFS(), reg = fsDelDia(gal, d.fecha, D.registros); if(reg){ reg.ppm30 = null; reg.estado = fsEstadoDe(reg); setFS(D); } }
+      if(t.tipo === "huevos" && d.recs) d.recs = d.recs.filter(x => x.tarea !== k);
+      const obs = r.obs; delete d.t[k];
+      if(obs) d.t[k] = { obs };
+      opVals = Object.assign({ __k: k }, r.v || {});
+    }
+    function stepper(id, val, paso, dec){
+      return `<div class="op-step"><button type="button" data-op="menos" data-k="${id}" data-p="${paso}">−</button><div class="v" id="opv_${id}">${dec ? Number(val).toFixed(1).replace(".", ",") : val}</div><button type="button" data-op="mas" data-k="${id}" data-p="${paso}">+</button></div>`;
+    }
+    function relojTxt(ms){ const s = Math.max(0, Math.round(ms / 1000)); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); }
+    function renderOperario(){
+      const root = $("operarioRoot"); if(!root) return;
+      if(opProd){ renderProduccionOp(root); return; }
+      const prob = problemaGalpones();
+      if(prob.length){
+        root.innerHTML = `<div class="op-card" style="border:3px solid #DC2626;"><div class="op-ic">✋</div><div class="op-nm">La rutina está detenida</div>
+          <div class="op-sub">No se sabe en qué orden recorrer los galpones. Avise a Producción.</div>
+          ${prob.map(t => `<div class="op-alerta" style="text-align:left;">${esc(t)}</div>`).join("")}
+          <button type="button" class="op-btn gris" data-op="prod" style="margin-top:auto;">⚙️ Producción: arreglarlo</button></div>`;
+        if(opDicho !== "detenida"){ opDicho = "detenida"; hablar("La rutina está detenida. No se sabe en qué orden recorrer los galpones. Avise a Producción."); }
+        if(!opTick) opTick = setInterval(tickOperario, 1000);
+        return;
+      }
+      const f = todayISO(), d = opDia(f), c = cumplimientoDia(f), x = siguienteTarea(f);
+      const timers = opGalpones().filter(g => d.timer[g.id] && Date.now() < d.timer[g.id] && !(d.t["cloro2@" + g.id] && d.t["cloro2@" + g.id].fin));
+      let h = `<div class="op-top"><div><b>Hoy ${c.hechas} de ${c.total}</b> tareas</div><div class="op-bar"><i style="width:${c.total ? c.hechas / c.total * 100 : 0}%"></i></div>${(d.recs || []).length ? `<div>🥚 ${(d.recs || []).length}</div>` : ""}</div>`;
+      if(opRev != null){ renderRevision(root, f, h); return; }
+      if(x && x.extra2 && !d.extraVisto && !(d.t[x.key] && d.t[x.key].ini)){
+        const ex = tareasDelDia(f).filter(y => y.extra2 && !cerradaOp(d.t[y.key]));
+        root.innerHTML = h + `<div class="op-card"><div class="op-ic">🎉</div><div class="op-nm">Terminó la rutina diaria</div>
+          <div class="op-sub">Ahora siguen las tareas de hoy que no son de todos los días:</div>
+          ${ex.map(y => `<div style="font-size:20px; font-weight:800; margin:4px 0;">${y.t.ic} ${esc(y.t.nombre)}${y.extra ? `<br><small style="font-weight:600; color:var(--texto-suave);">${esc(y.extra)}</small>` : ""}</div>`).join("")}
+          <button type="button" class="op-btn verde grande" data-op="extra-ok">▶ SEGUIR</button>
+          <div class="op-pie"><button type="button" class="op-mini" data-op="anterior">↩ Revisar lo hecho</button></div></div>
+          <button type="button" class="op-prod" data-op="prod">⚙️ Producción</button>`;
+        if(opDicho !== "extra"){ opDicho = "extra"; hablar("Terminó la rutina diaria. Ahora siguen las tareas de hoy que no son de todos los días: " + ex.map(y => y.t.nombre).join(", ") + "."); }
+        return;
+      }
+      if(opRec){
+        root.innerHTML = h + `<div class="op-card"><div class="op-ic">🥚</div><div class="op-nm">¿De qué galpón trae huevos?</div><div class="op-sub">Toque el galpón. Queda anotada la hora.</div>
+          ${opGalpones().map(g => `<button type="button" class="op-btn verde" data-op="rec-ok" data-v="${g.id}">🏠 ${esc(g.nombre)}</button>`).join("")}
+          <button type="button" class="op-mini" data-op="rec-x" style="margin-top:auto;">↩ Volver</button></div>`;
+        return;
+      }
+      timers.forEach(g => h += `<div class="op-timer">⏱ Cloro ${esc(g.nombre)}: faltan <b data-optimer="${g.id}">${relojTxt(d.timer[g.id] - Date.now())}</b></div>`);
+      if(!x){
+        const pend = tareasDelDia(f).filter(y => y.t.tipo === "medir2" && !cerradaOp(d.t[y.key]));
+        if(pend.length){
+          h += `<div class="op-card"><div class="op-ic">⏳</div><div class="op-nm">Espere el cloro</div><div class="op-sub">Mientras tanto, aliste lo del siguiente galpón o lave lo que haya.</div>
+            <div class="op-pie" style="margin-top:auto;"><button type="button" class="op-mini" data-op="anterior">↩ Revisar lo hecho</button><button type="button" class="op-mini" data-op="rec">🥚 Recogí huevos</button></div></div>`;
+        } else {
+          h += `<div class="op-card"><div class="op-ic">🎉</div><div class="op-nm">¡Terminó la rutina!</div><div class="op-sub">${c.hechas} de ${c.total} tareas hechas</div>
+            <button type="button" class="op-btn verde" data-op="formato">🖨️ Formato para firmar</button>
+            <div class="op-pie" style="margin-top:auto;"><button type="button" class="op-mini" data-op="anterior">↩ Revisar lo hecho</button></div></div>`;
+        }
+      } else {
+        const r = d.t[x.key] || {}, enMarcha = r.ini && !r.fin;
+        const lugar = x.galNom ? `🏠 ${esc(x.galNom)}${x.galEdad != null ? " · " + Math.round(x.galEdad) + " semanas" : ""}${x.galPrimero ? `<div style="font-size:12px; font-weight:500; opacity:.85;">Primero las más jóvenes, para no llevarles microorganismos de las viejas.</div>` : ""}` : x.extra ? esc(x.extra) : "";
+        const conCampos = enMarcha && ["decision", "medir2", "huevos", "aves", "mallas"].indexOf(x.t.tipo) >= 0;
+        h += `<div class="op-card ${conCampos ? "cc" : ""}">${lugar ? `<div class="op-lugar">${lugar}</div>` : ""}<div class="op-ic">${x.t.ic}</div><div class="op-nm">${esc(x.t.nombre)}</div>
+          <button type="button" class="op-voz" data-op="voz">🔊</button>`;
+        if(opNohecha){
+          h += `<div class="op-sub">¿Por qué no se pudo?</div><div class="op-grid">${OP_NOHECHA.map(m => `<button type="button" class="op-btn gris" data-op="nohecha-ok" data-v="${m[0]}"><span style="font-size:26px;">${m[1]}</span><br>${m[2]}</button>`).join("")}</div>
+            <button type="button" class="op-mini" data-op="nohecha-x">↩ Volver</button>`;
+        } else if(!enMarcha){
+          h += `<button type="button" class="op-btn verde grande" data-op="ini">▶ EMPEZAR</button>`;
+        } else {
+          h += `<div class="op-reloj" data-opclock="${r.ini}">${relojTxt(Date.now() - r.ini)}</div>`;
+          const v = opVals;
+          if(x.t.tipo === "decision"){
+            if(v.ppm == null) v.ppm = 2; if(v.tanque == null) v.tanque = "";
+            h += `<div class="op-lbl">💧 Cloro (ppm)</div>${stepper("ppm", v.ppm, 1)}
+              <div class="op-lbl">🛢️ El tanque está…</div><div class="op-grid2"><button type="button" class="op-btn ${v.tanque === "alto" ? "azul" : "gris"}" data-op="tanque" data-v="alto">⬆️ Más de la mitad</button><button type="button" class="op-btn ${v.tanque === "bajo" ? "azul" : "gris"}" data-op="tanque" data-v="bajo">⬇️ Menos de la mitad</button></div>`;
+          } else if(x.t.tipo === "medir2"){
+            if(v.ppm == null) v.ppm = 2;
+            h += `<div class="op-lbl">💧 Cloro ahora (ppm)</div>${stepper("ppm", v.ppm, 1)}${v.ppm < 2 ? `<div class="op-alerta">⚠️ Bajo: ${FS_CORR_TXT}</div>` : ""}`;
+          } else if(x.t.tipo === "huevos"){
+            if(v.sucios == null) v.sucios = 0;
+            h += `<div class="op-lbl">💩 Huevos sucios</div>${stepper("sucios", v.sucios, 1)}`;
+          } else if(x.t.tipo === "aves"){
+            if(v.muertas == null) v.muertas = 0;
+            h += `<div class="op-lbl">⚰️ Gallinas muertas</div>${stepper("muertas", v.muertas, 1)}`;
+          } else if(x.t.tipo === "mallas"){
+            if(v.malla !== "nov"){
+              h += `<div class="op-grid2"><button type="button" class="op-btn ${v.malla === "ok" ? "azul" : "gris"}" data-op="malla" data-v="ok">✅ Todo bien</button><button type="button" class="op-btn gris" data-op="malla" data-v="nov">🕳️ Hay un hueco</button></div>`;
+            } else {
+              const g = opGalpones().find(g => g.id === x.gal), pts = g && g.appId ? puntosMalla().filter(p => p.g.id === g.appId).sort((a, b) => (b.activo ? 1 : 0) - (a.activo ? 1 : 0)) : [];
+              h += `<div class="op-lbl">📍 ¿Dónde?</div><div class="op-grid2">${pts.map(p => `<button type="button" class="op-btn ${v.mallaDonde === p.id ? "rojo" : "gris"}" data-op="mdonde" data-v="${p.id}" style="font-size:16px; min-height:56px;">${p.p ? "Potrero #" + p.p.num : "🏠 Galpón"}</button>`).join("")}</div>
+                <div class="op-lbl">🔧 ¿Qué hizo?</div><div class="op-grid">${[["Arreglo realizado", "✅ Lo arreglé"], ["Arreglo temporal", "🪵 Arreglo temporal"], ["Requiere arreglo", "⏳ Queda para después"]].map(o => `<button type="button" class="op-btn ${v.mallaQue === o[0] ? "azul" : "gris"}" data-op="mque" data-v="${o[0]}" style="font-size:15px; min-height:56px;">${o[1]}</button>`).join("")}
+                <button type="button" class="op-btn gris" data-op="malla" data-v="ok" style="font-size:15px; min-height:56px;">↩ No, todo bien</button></div>`;
+            }
+          } else if(x.t.tipo === "dosis"){
+            h += `<div class="op-sub">⚖️ ${String(getOpCfg().dosisG).replace(".", ",")} g · ${esc(fsVol(x.gal))} · ⏱ ${getOpCfg().esperaMin} min${d.cloro[x.gal] && d.cloro[x.gal].tanqueBajo ? "<br>🚰 Cierre la llave: el tanque ya debe estar lleno" : ""}</div>`;
+          }
+          if(x.t.id === "clasificar" || x.t.id === "armar") h += `<button type="button" class="op-btn azul" data-op="regprod" data-v="${x.t.id === "armar" ? "sub-armado" : "sub-recoleccion"}" style="font-size:18px; min-height:60px;">📋 ${x.t.id === "armar" ? "Abrir armar cubetas" : "Registrar la recolección"}</button>`;
+          h += `<button type="button" class="op-btn verde grande" data-op="fin">✅ TERMINÉ</button>`;
+        }
+        if(!opNohecha){
+          h += `<div class="op-pie">${hayAnterior(d) ? `<button type="button" class="op-mini" data-op="anterior">↩ Anterior</button>` : ""}
+            ${x.t.cuandoToque ? `<button type="button" class="op-mini" data-op="notoco">🚫 Hoy no tocó</button>` : `<button type="button" class="op-mini" data-op="nohecha">⏭ No se pudo</button>`}</div>
+            <div class="op-pie"><button type="button" class="op-mini ${grab ? "rec" : ""}" data-op="nota">${grab ? "⏹ Parar" : "🎙 Voz"}</button>
+            <button type="button" class="op-mini" data-op="escribir">📝 Escribir${r.obs ? " ✓" : ""}</button>
+            <button type="button" class="op-mini" data-op="rec">🥚 Recogí huevos</button></div>`;
+        }
+        h += `</div>`;
+      }
+      h += `<button type="button" class="op-prod" data-op="prod">⚙️ Producción</button>`;
+      root.innerHTML = h;
+      if(x && !opNohecha && !(d.t[x.key] && d.t[x.key].ini) && opDicho !== x.key){ opDicho = x.key; hablar(vozTarea(x)); }
+      if(!opTick) opTick = setInterval(tickOperario, 1000);
+    }
+    let opDicho = "";
+    function tickOperario(){
+      if(!$("view-operario") || !$("view-operario").classList.contains("active")){ clearInterval(opTick); opTick = null; return; }
+      const d = opDia(todayISO());
+      document.querySelectorAll("[data-opclock]").forEach(el => el.textContent = relojTxt(Date.now() - (+el.dataset.opclock)));
+      let fin = false;
+      document.querySelectorAll("[data-optimer]").forEach(el => { const e = d.timer[el.dataset.optimer]; el.textContent = relojTxt(e - Date.now()); if(Date.now() >= e) fin = true; });
+      if(fin){
+        const g = opGalpones().find(g => d.timer[g.id] && Date.now() >= d.timer[g.id] && !(d.avisado || {})[g.id]);
+        if(g){ d.avisado = d.avisado || {}; d.avisado[g.id] = 1; guardarOpDia(d); try{ navigator.vibrate && navigator.vibrate([400, 200, 400]); }catch(e){} hablar(`Ya pasaron ${numPalabras(getOpCfg().esperaMin)} minutos. Cuando termine, mida otra vez el cloro de ${g.nombre}.`); }
+        const enMarcha = Object.keys(d.t).some(k => d.t[k].ini && !d.t[k].fin && !d.t[k].nohecha);
+        if(!enMarcha) renderOperario();
+      }
+    }
+    function marcarInicioRutina(d){
+      if(Object.keys(d.t).length) return;
+      try{
+        if(localStorage.getItem("avicola_op_evento_v1")) return;
+        const a = getEventos(); a.push({ id: uid(), fecha: d.fecha, tipo: "metodo", loteId: "", creado: new Date().toISOString(),
+          nota: "Primera jornada de la Rutina del operario en CordiApp: los tiempos por tarea pasan del tracker personal a CordiApp (comparar en paralelo 1–2 semanas) y el cumplimiento pasa a calcularse sobre la rutina completa (cambia el denominador; no es comparable con el de bioseguridad)." });
+        setEventos(a); localStorage.setItem("avicola_op_evento_v1", "1");
+      }catch(e){}
+    }
+    function finalizarTarea(x, d, vals){
+      const r = d.t[x.key]; r.fin = Date.now(); vals = vals || {}; r.dur = Math.round((r.fin - r.ini) / 1000); r.v = Object.assign({}, vals);
+      const cfg = getOpCfg(), hoy = d.fecha;
+      if(x.t.tipo === "decision"){
+        const ppm = Math.round(vals.ppm * 10) / 10, bajo = vals.tanque === "bajo";
+        const clorar = ppm < 2 || bajo;
+        d.cloro[x.gal] = { ppm, tanqueBajo: bajo, clorar };
+        // FOR-SAN-01: primera medición
+        const D = getFS(); const ex = fsDelDia(x.gal, hoy, D.registros);
+        const reg = ex && ex.tipo === "diario" ? ex : { id: uid(), galpon: x.gal, tipo: "diario", fecha: hoy, creado: new Date().toISOString() };
+        Object.assign(reg, { hora: fsAhora(), responsable: cfg.operario, ppmAntes: ppm, clorado: clorar ? "si" : "no", motivo: clorar ? "" : (ppm <= 4 ? "ppm en rango" : "otro (ver observaciones)"),
+          obs: !clorar && ppm > 4 ? "ppm sobre 4: no se clora (registro desde la rutina del operario)" : (reg.obs || ""), producto: clorar ? (D.ultimo.producto || "Cloro") : "", dosis: clorar ? cfg.dosisG : null, volumen: clorar ? fsVol(x.gal) : "", ppm30: null, ppmCorr: null });
+        reg.estado = fsEstadoDe(reg); reg.actualizado = new Date().toISOString();
+        if(!ex) D.registros.push(reg); setFS(D);
+        hablar(clorar ? (bajo ? "Hay que rellenar y clorar." : "Hay que clorar.") : "No hay que clorar hoy. Siga.");
+      } else if(x.t.tipo === "dosis"){
+        d.timer[x.gal] = Date.now() + getOpCfg().esperaMin * 60 * 1000;
+      } else if(x.t.tipo === "medir2"){
+        const ppm = Math.round(vals.ppm * 10) / 10, D = getFS(), reg = fsDelDia(x.gal, hoy, D.registros);
+        if(reg){ reg.ppm30 = ppm; reg.hora30 = fsAhora(); reg.estado = fsEstadoDe(reg); reg.actualizado = new Date().toISOString(); setFS(D); }
+        if(ppm < 2) hablar(FS_CORR_TXT);
+      } else if(x.t.tipo === "mallas" && vals.malla){
+        const g = opGalpones().find(g => g.id === x.gal), arr = getMallas(); r.creados = [];
+        if(g && g.appId) puntosMalla().filter(p => p.g.id === g.appId && (p.activo || p.id === vals.mallaDonde) && ((vals.malla === "nov" && p.id === vals.mallaDonde) || !arr.some(m => m.potreroId === p.id && m.fecha === hoy))).forEach(p => {
+          const nov = vals.malla === "nov" && p.id === vals.mallaDonde, id = uid(); r.creados.push(id);
+          arr.push({ id, galponId: g.appId, potreroId: p.id, fecha: hoy, estado: nov ? vals.mallaQue : "Sin novedad",
+            observaciones: nov ? "Reportado por el operario en la rutina: hueco encontrado · " + ({ "Arreglo realizado": "lo arregló", "Arreglo temporal": "puso un arreglo temporal (falta el arreglo definitivo)", "Requiere arreglo": "queda para arreglar después" })[vals.mallaQue] + (r.obs ? " · " + r.obs : "") : "", fotos: [], creado: new Date().toISOString() });
+        });
+        setMallas(arr);
+      } else if(x.t.tipo === "huevos"){
+        d.recs = d.recs || []; d.recs.push({ ts: Date.now(), gal: x.gal, sucios: vals.sucios || 0, tarea: x.key });
+      }
+    }
+    document.addEventListener("click", function(e){
+      const el = e.target.closest ? e.target.closest("[data-op]") : null; if(!el) return;
+      const a = el.dataset.op, f = todayISO(), d = opDia(f), x = siguienteTarea(f);
+      if(a === "prod"){ opProd = true; renderOperario(); irArriba(); return; }
+      if(a === "volver-op"){ opProd = false; renderOperario(); return; }
+      if(a === "formato"){ formatoJornada(el.dataset.f || f); return; }
+      if(a === "nota"){ alternarGrabacion(x ? x.t.nombre + (x.galNom ? " · " + x.galNom : "") : ""); return; }
+      if(a === "rec"){ opRec = true; renderOperario(); return; }
+      if(a === "rec-x"){ opRec = false; renderOperario(); return; }
+      if(a === "rec-ok"){ d.recs = d.recs || []; d.recs.push({ ts: Date.now(), gal: el.dataset.v }); guardarOpDia(d); opRec = false; showToast("🥚 Recolección anotada", "ok"); renderOperario(); return; }
+      if(a === "anterior"){ opRev = cerradosOrden(f).length - 1; opEdit = false; opVals = {}; opNohecha = false; renderOperario(); return; }
+      if(a === "rev-prev"){ opRev = Math.max(0, opRev - 1); renderOperario(); return; }
+      if(a === "rev-next"){ const n = cerradosOrden(f).length; if(opRev >= n - 1) opRev = null; else opRev++; renderOperario(); return; }
+      if(a === "rev-x"){ opRev = null; opEdit = false; opVals = {}; renderOperario(); return; }
+      if(a === "rev-edit"){ const y = cerradosOrden(f)[opRev]; opVals = Object.assign({ __k: "rev" }, (d.t[y.key] && d.t[y.key].v) || {}); opEdit = true; renderOperario(); return; }
+      if(a === "rev-cancel"){ opEdit = false; opVals = {}; renderOperario(); return; }
+      if(a === "rev-save"){ guardarCorreccion(f); return; }
+      if(a === "extra-ok"){ d.extraVisto = true; guardarOpDia(d); opDicho = ""; renderOperario(); return; }
+      if(opRev != null && (a === "mas" || a === "menos" || a === "tanque" || a === "mque")){
+        if(a === "tanque" || a === "mque"){ opVals[a === "tanque" ? "tanque" : "mallaQue"] = el.dataset.v; renderOperario(); return; }
+        const k = el.dataset.k, pp = parseFloat(el.dataset.p); opVals[k] = Math.max(0, Math.round(((opVals[k] || 0) + (a === "mas" ? pp : -pp)) * 10) / 10); renderOperario(); return;
+      }
+      if(opRev != null && a === "escribir"){
+        const y = cerradosOrden(f)[opRev], r0 = d.t[y.key] || {};
+        openFormModal({ title: "📝 Nota · " + y.t.nombre, saveLabel: "💾 Guardar nota", fields: [{ key: "obs", label: "Observación", type: "textarea" }], values: { obs: r0.obs || "" },
+          onSave: function(out){ const d2 = opDia(f); d2.t[y.key].obs = (out.obs || "").trim(); guardarOpDia(d2); renderOperario(); } });
+        return;
+      }
+      if(a === "regprod"){ abrirProd(el.dataset.modo || "rutina", el.dataset.v); return; }
+      if(!x) return;
+      if(a === "escribir"){
+        const r0 = d.t[x.key] || {};
+        openFormModal({ title: "📝 Nota · " + x.t.nombre, saveLabel: "💾 Guardar nota", fields: [{ key: "obs", label: "Observación", type: "textarea" }], values: { obs: r0.obs || "" },
+          onSave: function(out){ const d2 = opDia(f); d2.t[x.key] = Object.assign(d2.t[x.key] || {}, { obs: (out.obs || "").trim() }); guardarOpDia(d2); renderOperario(); } });
+        return;
+      }
+      if(a === "notoco"){ d.t[x.key] = Object.assign(d.t[x.key] || {}, { na: true, cuando: Date.now() }); guardarOpDia(d); opDicho = ""; opVals = {}; renderOperario(); return; }
+      if(a === "voz"){ hablar(vozTarea(x)); return; }
+      if(a === "ini"){ marcarInicioRutina(d); d.t[x.key] = Object.assign({ ini: Date.now() }, (d.t[x.key] && d.t[x.key].obs) ? { obs: d.t[x.key].obs } : {}); if(!opVals || opVals.__k !== x.key) opVals = { __k: x.key }; guardarOpDia(d); renderOperario(); return; }
+      if(a === "mas" || a === "menos"){
+        const k = el.dataset.k, p = parseFloat(el.dataset.p); let v = (opVals[k] || 0) + (a === "mas" ? p : -p);
+        v = Math.max(0, Math.round(v * 10) / 10); opVals[k] = v; renderOperario(); return;
+      }
+      if(a === "tanque"){ opVals.tanque = el.dataset.v; renderOperario(); return; }
+      if(a === "malla"){ opVals.malla = el.dataset.v; if(el.dataset.v === "ok"){ delete opVals.mallaDonde; delete opVals.mallaQue; } renderOperario(); return; }
+      if(a === "mdonde"){ opVals.mallaDonde = el.dataset.v; renderOperario(); return; }
+      if(a === "mque"){ opVals.mallaQue = el.dataset.v; renderOperario(); return; }
+      if(a === "fin"){
+        if(x.t.tipo === "decision" && !opVals.tanque){ hablar("Toque cómo está el tanque."); showToast("Toque cómo está el tanque", "err"); return; }
+        if(x.t.tipo === "mallas" && !opVals.malla){ hablar("Toque si las mallas están bien o si hay un hueco."); showToast("Toque cómo están las mallas", "err"); return; }
+        if(x.t.tipo === "mallas" && opVals.malla === "nov" && (!opVals.mallaDonde || !opVals.mallaQue)){ hablar("Toque dónde está el hueco y qué hizo."); showToast("Toque dónde y qué hizo", "err"); return; }
+        const vv = Object.assign({}, opVals); delete vv.__k; finalizarTarea(x, d, vv); opVals = {}; guardarOpDia(d); opDicho = ""; renderOperario(); return;
+      }
+      if(a === "nohecha"){ opNohecha = true; renderOperario(); return; }
+      if(a === "nohecha-x"){ opNohecha = false; renderOperario(); return; }
+      if(a === "nohecha-ok"){ d.t[x.key] = Object.assign(d.t[x.key] || {}, { nohecha: el.dataset.v, fin: null, cuando: Date.now() }); opNohecha = false; opVals = {}; guardarOpDia(d); opDicho = ""; renderOperario(); return; }
+    });
+
+    // ---------- Formato del día para imprimir y firmar ----------
+    function filasJornada(f){
+      const d = opDia(f), L = tareasDelDia(f);
+      const hm = ms => { const x = new Date(ms); return String(x.getHours()).padStart(2, "0") + ":" + String(x.getMinutes()).padStart(2, "0"); };
+      const t = [["#", "Tarea", "Galpón", "Inicio", "Fin", "Min", "Estándar", "Resultado"]];
+      L.forEach((x, i) => {
+        const r = d.t[x.key] || {}, v = r.v || {};
+        let res = r.na ? "No tocó hoy" : r.nohecha ? "No se pudo: " + ((OP_NOHECHA.find(m => m[0] === r.nohecha) || [])[2] || "") : r.fin ? "Hecha" : "Pendiente";
+        if(r.fin && x.t.tipo === "decision") res += ` · ${String(v.ppm).replace(".", ",")} ppm · tanque ${v.tanque === "bajo" ? "bajo la mitad" : "sobre la mitad"} · ${d.cloro[x.gal] && d.cloro[x.gal].clorar ? "se clora" : "no se clora"}`;
+        if(r.fin && x.t.tipo === "medir2") res += ` · ${String(v.ppm).replace(".", ",")} ppm`;
+        if(r.fin && x.t.tipo === "huevos") res += ` · ${v.sucios || 0} sucios`;
+        if(r.fin && x.t.tipo === "aves") res += ` · ${v.muertas || 0} muertas`;
+        if(r.fin && x.t.tipo === "mallas") res += v.malla === "nov" ? ` · hueco: ${(v.mallaQue || "").toLowerCase()}` : " · sin novedad";
+        if(r.obs) res += " · Nota: " + r.obs;
+        t.push([String(i + 1), x.t.nombre + (x.extra ? " (" + x.extra + ")" : ""), x.galNom || "", r.ini ? hm(r.ini) : "", r.fin ? hm(r.fin) : "", r.dur ? String(Math.round(r.dur / 6) / 10).replace(".", ",") : "", x.t.std ? x.t.std + " min" : "", res]);
+      });
+      const recs = (d.recs || []).map(x => hm(x.ts) + " " + ((FS_GAL.find(g => g.id === x.gal) || {}).nombre || ""));
+      return { t, recs };
+    }
+    async function formatoJornada(f){
+      const c = cumplimientoDia(f), cfg = getOpCfg(), P = DocxLite.p, FJ = filasJornada(f), t = FJ.t;
+      {
+      const ch = [P("Avícola La Cordillera · Finca La Cordillera", { bold: true, size: 24 }), P("Registro diario de la rutina del operario", { bold: true, size: 28, after: 60 }),
+        P(`Fecha: ${fmtFechaLegible(f)}  ·  Operario: ${cfg.operario}  ·  Cumplimiento: ${c.hechas} de ${c.total} tareas (${c.pct != null ? Math.round(c.pct) : 0} %)`, { after: 160 }),
+        DocxLite.table(t),
+        P(`Recolecciones de huevo en el día: ${FJ.recs.length}${FJ.recs.length ? " (" + FJ.recs.join(", ") + ")" : ""}`, { before: 120 }),
+        P("Operario: ____________________   Firma: ____________________   Fecha: __________", { before: 400 }),
+        P("Verificado por: ______________   Firma: ____________________   Fecha: __________", { before: 240 })];
+      await empaquetarYCompartirWord(DocxLite.blob(ch), `Rutina_operario_${f}.docx`);
+      }
+    }
+    function diasRutinaPeriodo(d1, d2){ const D = getOpDias(); return Object.keys(D).filter(f => (!d1 || f >= d1) && (!d2 || f <= d2) && Object.keys(D[f].t || {}).length).sort(); }
+
+    // ---------- Panel de Producción: ajustar tareas, ver jornadas, notas y tiempos ----------
+    async function renderProduccionOp(root){
+      const cfg = getOpCfg(), D = getOpDias(), hoy = todayISO();
+      const BL = { ini: "Al llegar", gal: "En cada galpón (se repite)", fin: "Al terminar" }, FQ = { diaria: "diaria", semanal: "cada 7 días", mensual: "mensual", "auto-pesaje": "cuando toca pesaje", "auto-vacuna": "cuando toca vacuna", "auto-rociada": "cuando toca rociada" };
+      let h = `<button type="button" class="pa-back" data-op="volver-op">← Volver a la rutina</button>
+        <div class="card"><h2><span class="dot"></span>Hoy · ${fmtFechaLegible(hoy)}</h2>
+        <p style="font-size:12px; color:var(--texto-suave); margin-bottom:6px;">Las tareas exactas de hoy, en orden (las no diarias solo aparecen el día que les toca).</p>
+        ${tareasDelDia(hoy).map((x, i) => { const r = (opDia(hoy).t[x.key]) || {}; return `<div class="kv"><span>${i + 1}. ${x.t.ic} ${esc(x.t.nombre)}${x.galNom ? " · " + esc(x.galNom) : ""}${x.extra ? " · " + esc(x.extra) : ""}</span><b>${r.fin ? "✅ " + Math.round(r.dur / 60) + " min" : r.nohecha ? "⏭" : r.ini ? "▶" : "—"}</b></div>`; }).join("")}
+        <button type="button" class="btn btn-green" data-op="formato" data-f="${hoy}" style="margin-top:8px;">🖨️ Formato de hoy para firmar</button></div>`;
+      // Tiempos promedio por tarea vs estándar (para correr en paralelo con el tracker)
+      const tiempos = {};
+      Object.keys(D).forEach(f => Object.keys(D[f].t || {}).forEach(k => { const r = D[f].t[k]; if(r.dur){ const id = k.split("@")[0]; (tiempos[id] = tiempos[id] || []).push(r.dur / 60); } }));
+      h += `<div class="card"><h2><span class="dot"></span>⏱ Tiempo por tarea</h2><p style="font-size:12px; color:var(--texto-suave); margin-bottom:6px;">Promedio de todas las jornadas. Compáralo con el tracker durante las semanas en paralelo.</p>`;
+      const ids = Object.keys(tiempos);
+      h += ids.length ? ids.map(id => { const t = cfg.tareas.find(x => x.id === id) || { nombre: id, ic: "" }, a = tiempos[id], m = a.reduce((s, v) => s + v, 0) / a.length;
+        return `<div class="kv"><span>${t.ic} ${esc(t.nombre)} (${a.length})</span><b>${fmtN(m, 1)} min${t.std ? " · est. " + t.std : ""}</b></div>`; }).join("") : `<div class="empty-msg">Aún no hay jornadas cronometradas.</div>`;
+      h += `</div><div class="card"><h2><span class="dot"></span>📅 Jornadas</h2>`;
+      const fs = Object.keys(D).filter(f => Object.keys(D[f].t || {}).length).sort().reverse().slice(0, 30);
+      h += fs.length ? fs.map(f => { const c = cumplimientoDia(f); return `<div class="kv"><span>${fmtFechaLegible(f)}</span><b>${c.hechas} de ${c.total} <button type="button" class="btn btn-sec btn-sm" style="width:auto; margin-left:6px;" data-op="formato" data-f="${f}">🖨️</button></b></div>`; }).join("") : `<div class="empty-msg">Sin jornadas.</div>`;
+      h += `</div><div class="card"><h2><span class="dot"></span>🎙 Notas de voz del operario</h2><div id="opNotas"><div class="empty-msg">Cargando…</div></div></div>`;
+      const gsA = getGalpones(), opG = opGalpones(), probG = problemaGalpones();
+      h += `<div class="card" ${probG.length ? 'style="border:2px solid #DC2626;"' : ""}><h2><span class="dot"></span>🏠 Galpones de la rutina</h2>
+        <p style="font-size:12px; color:var(--texto-suave); margin-bottom:6px;">Cada galpón de la rutina va amarrado a un galpón de Pastoreo. El orden sale de la edad de sus lotes: primero el de las gallinas más jóvenes.</p>
+        ${probG.map(t => `<div class="banner" style="background:#FEE2E2; color:#991B1B; margin-bottom:6px;">${esc(t)}</div>`).join("")}
+        ${opG.map(g => `<div class="form-group"><label>${esc(g.nombre)}${g.edad != null ? " · " + Math.round(g.edad) + " semanas" : ""}</label><select data-opgal="${g.id}"><option value="">— Sin vincular —</option>${gsA.map(x => `<option value="${x.id}" ${x.id === g.appId ? "selected" : ""}>${esc(x.nombre)}</option>`).join("")}</select></div>`).join("")}
+        <div style="font-size:12px;">Orden de hoy: <b>${opG.map(g => g.nombre).join(" → ")}</b></div></div>`;
+      h += `<div class="card"><h2><span class="dot"></span>⚙️ Ajustar la rutina</h2>
+        <div class="fs-mini"><div class="form-group"><label>Nombre del operario</label><input type="text" id="opNombre" value="${esc(cfg.operario)}"></div>
+        <div class="form-group"><label>Gramos de cloro</label><input type="number" inputmode="decimal" id="opDosis" value="${cfg.dosisG}"></div></div>
+        <div class="form-group"><label>Minutos de espera antes de la 2ª medición</label><input type="number" inputmode="numeric" id="opEspera" value="${cfg.esperaMin}"></div>
+        <label style="display:flex; gap:8px; align-items:center; font-size:13px; margin-bottom:10px;"><input type="checkbox" id="opModo" ${localStorage.getItem(LS_OPMODO) === "1" ? "checked" : ""}> En este teléfono, abrir la app directo en la rutina (para el celular del operario)</label>
+        <p style="font-size:12px; color:var(--texto-suave);">Orden del recorrido. Usa ↑ ↓ para mover, ✏️ para cambiar nombre, ícono, frase en voz alta, estándar o frecuencia. En las frases, escribe <b>{dosis}</b>, <b>{espera}</b> o <b>{diasCalcio}</b> y la app dice el número de la configuración.</p>`;
+      ["ini", "gal", "fin"].forEach(b => {
+        h += `<div style="font-weight:800; margin:12px 0 4px;">${BL[b]}</div>`;
+        cfg.tareas.filter(t => t.bloque === b).forEach(t => {
+          h += `<div class="item-row" style="display:flex; gap:6px; align-items:center; ${t.activa ? "" : "opacity:.5;"}">
+            <input type="checkbox" data-opcfg="act" data-id="${t.id}" ${t.activa ? "checked" : ""}>
+            <div style="flex:1; font-size:13px;">${t.ic} ${esc(t.nombre)}<br><small style="color:var(--texto-suave);">${FQ[t.freq] || t.freq}${t.std ? " · est. " + t.std + " min" : ""}${t.tipo !== "normal" ? " · paso especial" : ""}</small></div>
+            <button type="button" class="btn btn-sec btn-sm" style="width:auto;" data-opcfg="up" data-id="${t.id}">↑</button><button type="button" class="btn btn-sec btn-sm" style="width:auto;" data-opcfg="down" data-id="${t.id}">↓</button>
+            <button type="button" class="btn btn-sec btn-sm" style="width:auto;" data-opcfg="ed" data-id="${t.id}">✏️</button></div>`;
+        });
+      });
+      h += `<p style="font-size:11px; color:var(--texto-suave); margin-top:8px;">Pasos especiales: la decisión del cloro (clorar si &lt; 2 ppm o el tanque está bajo la mitad), el relleno, la dosis que arranca 30 minutos y la segunda medición, que no aparece antes de tiempo. Esos pasos escriben solos el FOR-SAN-01 y la revisión de mallas.</p></div>
+        <div class="card"><h2><span class="dot"></span>Lista de bioseguridad anterior</h2><p style="font-size:12px; color:var(--texto-suave); margin-bottom:8px;">Sigue disponible durante la transición.</p><button type="button" class="btn btn-sec" data-op="rutina-ant">✅ Abrir la lista anterior</button></div>`;
+      root.innerHTML = h;
+      try{
+        const notas = (await listarNotas()).sort((a, b) => b.ts.localeCompare(a.ts));
+        const cont = $("opNotas"); if(!cont) return;
+        cont.innerHTML = notas.length ? notas.slice(0, 30).map(n => `<div class="item-row"><b>${fmtFechaLegible(n.fecha)} · ${new Date(n.ts).toTimeString().slice(0, 5)}</b>${n.tarea ? `<div style="font-size:12px; color:var(--texto-suave);">${esc(n.tarea)}</div>` : ""}
+          <audio controls preload="none" src="${URL.createObjectURL(n.blob)}" style="width:100%; margin-top:6px;"></audio></div>`).join("") : `<div class="empty-msg">Sin notas de voz.</div>`;
+      }catch(e){ const cont = $("opNotas"); if(cont) cont.innerHTML = `<div class="empty-msg">Este navegador no permite leer las notas.</div>`; }
+    }
+    document.addEventListener("click", function(e){
+      const el = e.target.closest ? e.target.closest("[data-opcfg]") : null;
+      if(!el){ const r = e.target.closest && e.target.closest('[data-op="rutina-ant"]'); if(r){ const b = document.querySelector('nav [data-view="view-rutina"]'); if(b) b.click(); } return; }
+      const a = el.dataset.opcfg, cfg = getOpCfg(), i = cfg.tareas.findIndex(t => t.id === el.dataset.id); if(i < 0) return;
+      const t = cfg.tareas[i];
+      if(a === "act"){ t.activa = el.checked; setOpCfg(cfg); renderOperario(); }
+      else if(a === "up" || a === "down"){
+        const mismos = cfg.tareas.map((x, k) => [x, k]).filter(p => p[0].bloque === t.bloque), pos = mismos.findIndex(p => p[1] === i), otro = mismos[a === "up" ? pos - 1 : pos + 1];
+        if(!otro) return; cfg.tareas[i] = otro[0]; cfg.tareas[otro[1]] = t; setOpCfg(cfg); renderOperario();
+      }
+      else if(a === "ed"){
+        const FQ = ["diaria", "semanal", "mensual"];
+        const fields = [{ key: "ic", label: "Ícono (emoji)", type: "text" }, { key: "nombre", label: "Nombre corto", type: "text" }, { key: "voz", label: "Lo que dice en voz alta", type: "textarea" }, { key: "std", label: "Estándar en minutos (opcional)", type: "number" }];
+        if(t.freq.indexOf("auto-") !== 0 && t.tipo === "normal") fields.push({ key: "freq", label: "Frecuencia", type: "select", options: FQ });
+        openFormModal({ title: "✏️ " + t.nombre, saveLabel: "💾 Guardar", fields, values: { ic: t.ic, nombre: t.nombre, voz: t.voz, std: t.std || "", freq: t.freq },
+          onSave: function(out){
+            if(!(out.nombre || "").trim()){ showToast("Escribe el nombre", "err"); return false; }
+            t.ic = (out.ic || t.ic).trim(); t.nombre = out.nombre.trim(); t.voz = (out.voz || "").trim(); const s = parseFloat(out.std); t.std = s > 0 ? s : undefined;
+            if(out.freq && FQ.indexOf(out.freq) >= 0) t.freq = out.freq;
+            setOpCfg(cfg); renderOperario();
+          } });
+      }
+    });
+    document.addEventListener("change", function(e){
+      if(!e.target) return;
+      if(e.target.id === "opNombre" || e.target.id === "opDosis" || e.target.id === "opEspera"){ const c = getOpCfg(); if(e.target.id === "opNombre") c.operario = e.target.value.trim() || "Operario"; else if(e.target.id === "opEspera"){ const v = parseInt(e.target.value, 10); if(v > 0) c.esperaMin = v; } else { const v = parseFloat(String(e.target.value).replace(",", ".")); if(v > 0) c.dosisG = v; } setOpCfg(c); showToast("Guardado: la voz y el reloj usan el valor nuevo", "ok"); }
+      if(e.target.dataset && e.target.dataset.opgal){
+        const c = getOpCfg(), k = e.target.dataset.opgal, v = e.target.value;
+        if(v && Object.keys(c.galMap).some(x => x !== k && c.galMap[x] === v)){ showToast("Ese galpón ya está vinculado al otro", "err"); renderOperario(); return; }
+        if(v) c.galMap[k] = v; else delete c.galMap[k]; c.galMap["_manual"] = true; setOpCfg(c); renderOperario(); return;
+      }
+      if(e.target.id === "opModo"){ try{ localStorage.setItem(LS_OPMODO, e.target.checked ? "1" : "0"); }catch(err){} showToast(e.target.checked ? "Este teléfono abrirá directo en la rutina" : "Este teléfono abrirá en el inicio", "ok"); }
+    });
+    const btnTabOp = document.querySelector('nav [data-view="view-operario"]');
+    if(btnTabOp) btnTabOp.addEventListener("click", function(){ opProd = false; opNohecha = false; opDicho = ""; renderOperario(); });
+    try{ if(window.speechSynthesis) speechSynthesis.getVoices(); }catch(e){}
+
     // Inicialización
     actualizarInfoPostura();
     renderListaDias();
@@ -5702,6 +6812,7 @@ Mantén un tono estrictamente profesional, técnico, basado en referencias de la
     migrarPastoreoAnterior().then(function(){ renderPastoreo(); verificarAlertasGlobales(); });
     renderInicio();
     try{ history.replaceState(null, ""); }catch(e){}
+    try{ if(localStorage.getItem("avicola_op_modo") === "1"){ const b = document.querySelector('nav [data-view="view-operario"]'); if(b) b.click(); } }catch(e){}
   })();
   </script>
 <script>
